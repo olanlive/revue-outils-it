@@ -7,6 +7,8 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-11-30 | Nexterm 1.2.3-BETA | acces-distant, self-hosting, rc | https://nexterm.dev/ | https://olanlive.github.io/revue-outils-it/#2026-11-30-nexterm-1-2-3-beta |
+| 2026-11-30 | Staaash 2.1.0 | stockage, self-hosting, emerging | https://staaash.org/ | https://olanlive.github.io/revue-outils-it/#2026-11-30-staaash-2-1-0 |
 | 2026-11-28 | FOG Project 1.6.1 | deploiement, imaging, pxe | https://fogproject.org/ | https://olanlive.github.io/revue-outils-it/#2026-11-28-fog-project-1-6-1 |
 | 2026-11-28 | Rackpad 1.9.0 | inventaire, reseau, self-hosting, emerging | https://rackpad.net/ | https://olanlive.github.io/revue-outils-it/#2026-11-28-rackpad-1-9-0 |
 | 2026-11-28 | NetBird 0.84.0 | reseau, acces-distant, self-hosting | https://netbird.io/ | https://olanlive.github.io/revue-outils-it/#2026-11-28-netbird-0-84-0 |

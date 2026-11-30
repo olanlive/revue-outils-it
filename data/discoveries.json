@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-11-30",
+    "name": "Nexterm 1.2.3-BETA",
+    "name_en": "Nexterm 1.2.3-BETA",
+    "summary": "Gestionnaire libre (MIT) de serveurs SSH, RDP et VNC dans le navigateur. La 1.2.3-BETA (28 nov), première depuis juillet, ajoute une appli mobile native, le Wake-on-LAN, la synchro des groupes OIDC et un serveur MCP ; le Trust Store casse la compat. Trouvé via la release GitHub.",
+    "summary_en": "Open source (MIT) browser-based manager for SSH, RDP and VNC servers. 1.2.3-BETA (Nov 28), the first since July, adds a native mobile app, Wake-on-LAN, OIDC group sync and an MCP server; the new Trust Store is breaking. Found via the GitHub release.",
+    "url": "https://nexterm.dev/",
+    "tags": [
+      "acces-distant",
+      "self-hosting",
+      "rc"
+    ],
+    "source": {
+      "label": "Release GitHub — gnmyt/Nexterm v1.2.3-BETA",
+      "label_en": "GitHub release — gnmyt/Nexterm v1.2.3-BETA",
+      "url": "https://github.com/gnmyt/Nexterm/releases/tag/v1.2.3-BETA"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "Staaash 2.1.0",
+    "name_en": "Staaash 2.1.0",
+    "summary": "Drive de fichiers auto-hébergé (AGPL) avec synchro desktop et partage. La 2.1.0 (29 nov) cherche dans le contenu des PDF et fichiers Office (OCR des scans), ajoute le SSO OIDC et des clés d'API limitées à un dossier. Projet jeune. Trouvé via Self-Host Weekly du 27 nov.",
+    "summary_en": "Self-hosted file drive (AGPL) with desktop sync and sharing. 2.1.0 (Nov 29) searches inside PDFs and Office files (with OCR for scans), adds OIDC single sign-on and API keys scoped to one folder. Young project. Found via Self-Host Weekly, Nov 27.",
+    "url": "https://staaash.org/",
+    "tags": [
+      "stockage",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 27 novembre 2026",
+      "label_en": "Self-Host Weekly — November 27, 2026",
+      "url": "https://selfh.st/weekly/2026-11-27/"
+    }
+  },
+  {
     "date": "2026-11-28",
     "name": "FOG Project 1.6.1",
     "name_en": "FOG Project 1.6.1",

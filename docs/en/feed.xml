@@ -5,8 +5,28 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Nexterm 1.2.3-BETA</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-30-nexterm-1-2-3-beta</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-30-nexterm-1-2-3-beta</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Open source (MIT) browser-based manager for SSH, RDP and VNC servers. 1.2.3-BETA (Nov 28), the first since July, adds a native mobile app, Wake-on-LAN, OIDC group sync and an MCP server; the new Trust Store is breaking. Found via the GitHub release.</description>
+      <category>acces-distant</category>
+      <category>self-hosting</category>
+      <category>rc</category>
+    </item>
+    <item>
+      <title>Staaash 2.1.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-30-staaash-2-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-30-staaash-2-1-0</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted file drive (AGPL) with desktop sync and sharing. 2.1.0 (Nov 29) searches inside PDFs and Office files (with OCR for scans), adds OIDC single sign-on and API keys scoped to one folder. Young project. Found via Self-Host Weekly, Nov 27.</description>
+      <category>stockage</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>FOG Project 1.6.1</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-28-fog-project-1-6-1</link>
@@ -998,25 +1018,6 @@
       <category>securite</category>
       <category>deploiement</category>
       <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Codex CLI 0.164.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-26-codex-cli-0-164-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-26-codex-cli-0-164-0</guid>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0100</pubDate>
-      <description>OpenAI's open source coding agent for the terminal (OpenAI account required) ships 0.164.0 (Oct 23): /presets for reusable prompts, inline /model and /permissions, and credential masking in remote Bash commands. Found via the GitHub release.</description>
-      <category>terminal</category>
-      <category>pipeline</category>
-      <category>securite</category>
-    </item>
-    <item>
-      <title>Pele 1.10.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-26-pele-1-10-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-26-pele-1-10-0</guid>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Obsidian's MIT-licensed, dependency-free engine that renders Mermaid diagrams to SVG, handy to document your network or farm, ships 1.10.0 (Oct 24) with more precise errors. Found via your X bookmarks (post by @obsdmd).</description>
-      <category>pipeline</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>
