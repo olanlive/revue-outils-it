@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-02",
+    "name": "Warpgate 0.31.1",
+    "name_en": "Warpgate 0.31.1",
+    "summary": "Le bastion SSH/RDP/HTTP open source (bêta vue le 22 nov) passe en stable : la 0.31.0 (30 nov) gère cibles, rôles et clés SSH en YAML façon GitOps, avec journal d'audit ; la 0.31.1 (1er déc) corrige 3 failles. Trouvé via la release GitHub.",
+    "summary_en": "The open source SSH/RDP/HTTP bastion (beta seen Nov 22) goes stable: 0.31.0 (Nov 30) manages targets, roles and SSH keys as GitOps-style YAML, with an admin audit log; 0.31.1 (Dec 1) fixes 3 vulnerabilities. Found via the GitHub release.",
+    "url": "https://warpgate.null.page/",
+    "tags": [
+      "acces-distant",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — warp-tech/warpgate v0.31.1",
+      "label_en": "GitHub release — warp-tech/warpgate v0.31.1",
+      "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.31.1"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Zerobyte 0.46.0",
+    "name_en": "Zerobyte 0.46.0",
+    "summary": "L'interface de sauvegardes restic (vue en 0.44) sauvegarde maintenant d'autres machines Linux via des agents distants (option à activer), mis à jour depuis l'UI ; restic 0.20 embarqué. 0.45 le 28 nov, 0.46 le 29. Trouvé via la release GitHub.",
+    "summary_en": "The restic backup web UI (seen at 0.44) can now back up other Linux machines through remote agents (opt-in), updated from the UI; ships restic 0.20. 0.45 on Nov 28, 0.46 on Nov 29. Found via the GitHub release.",
+    "url": "https://zerobyte.app/",
+    "tags": [
+      "sauvegarde",
+      "self-hosting",
+      "nas"
+    ],
+    "source": {
+      "label": "Release GitHub — nicotsx/zerobyte v0.46.0",
+      "label_en": "GitHub release — nicotsx/zerobyte v0.46.0",
+      "url": "https://github.com/nicotsx/zerobyte/releases/tag/v0.46.0"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Pangolin 1.27.2",
+    "name_en": "Pangolin 1.27.2",
+    "summary": "Correctif à installer pour le tunnel d'accès distant auto-hébergé (1.27 vue le 21 nov) : la 1.27.2 (30 nov) corrige une vingtaine de fuites d'isolation entre organisations, rôles et services internes. Trouvé via la release GitHub.",
+    "summary_en": "A patch worth installing for the self-hosted remote access tunnel (1.27 seen Nov 21): 1.27.2 (Nov 30) fixes about twenty isolation leaks between organizations, roles and internal services. Found via the GitHub release.",
+    "url": "https://pangolin.net/",
+    "tags": [
+      "acces-distant",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — fosrl/pangolin 1.27.2",
+      "label_en": "GitHub release — fosrl/pangolin 1.27.2",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.27.2"
+    }
+  },
+  {
     "date": "2026-11-30",
     "name": "Nexterm 1.2.3-BETA",
     "name_en": "Nexterm 1.2.3-BETA",

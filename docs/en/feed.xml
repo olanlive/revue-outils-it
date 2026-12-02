@@ -5,8 +5,38 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Warpgate 0.31.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-02-warpgate-0-31-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-02-warpgate-0-31-1</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The open source SSH/RDP/HTTP bastion (beta seen Nov 22) goes stable: 0.31.0 (Nov 30) manages targets, roles and SSH keys as GitOps-style YAML, with an admin audit log; 0.31.1 (Dec 1) fixes 3 vulnerabilities. Found via the GitHub release.</description>
+      <category>acces-distant</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Zerobyte 0.46.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-02-zerobyte-0-46-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-02-zerobyte-0-46-0</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The restic backup web UI (seen at 0.44) can now back up other Linux machines through remote agents (opt-in), updated from the UI; ships restic 0.20. 0.45 on Nov 28, 0.46 on Nov 29. Found via the GitHub release.</description>
+      <category>sauvegarde</category>
+      <category>self-hosting</category>
+      <category>nas</category>
+    </item>
+    <item>
+      <title>Pangolin 1.27.2</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-02-pangolin-1-27-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-02-pangolin-1-27-2</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <description>A patch worth installing for the self-hosted remote access tunnel (1.27 seen Nov 21): 1.27.2 (Nov 30) fixes about twenty isolation leaks between organizations, roles and internal services. Found via the GitHub release.</description>
+      <category>acces-distant</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>Nexterm 1.2.3-BETA</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-30-nexterm-1-2-3-beta</link>
@@ -988,35 +1018,6 @@
       <description>The Prometheus exporter for NVIDIA GPUs ships 1.16.0 (Oct 25): the NVML backend graduates out of experimental and reports clock throttling reasons (board limit, reliability). Handy for watching render farm GPUs. Found via the GitHub release.</description>
       <category>monitoring</category>
       <category>render-farm</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>OpenBao 2.7.2</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-27-openbao-2-7-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-27-openbao-2-7-2</guid>
-      <pubDate>Tue, 27 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The open source secrets vault (a Vault fork) ships 2.7.2 (Oct 26) with five security fixes, including a path traversal in transit and wildcards now denied by default in SSH certificates. Worth applying soon. Found via the GitHub release.</description>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Dozzle 11.3.5</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-26-dozzle-11-3-5</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-26-dozzle-11-3-5</guid>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The web-based Docker log viewer ships 11.3.5 (Oct 24): scheduled image and volume cleanup with a preview before deletion, container update alerts, uptime and disk I/O columns, and a Helm chart. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>deploiement</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Harbor 2.14.6</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-26-harbor-2-14-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-26-harbor-2-14-6</guid>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The CNCF's self-hosted container registry ships 2.14.6 (Oct 23): Go dependencies upgraded to fix high and critical CVEs, Go 1.26.10, an updated Trivy, and a byte limit against decompression bombs. Found via the GitHub release.</description>
-      <category>securite</category>
-      <category>deploiement</category>
       <category>self-hosting</category>
     </item>
   </channel>
