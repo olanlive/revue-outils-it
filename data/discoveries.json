@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-04",
+    "name": "OliveTin 3000.23.0",
+    "name_en": "OliveTin 3000.23.0",
+    "summary": "L'UI web qui lance tes scripts en un clic (vue en 3000.22) sort la 3000.23 le 2 déc : 7 failles corrigées, dont une critique (API ouverte sans login quand les invités devaient se connecter), traduction française et SBOM. Trouvé via la release GitHub.",
+    "summary_en": "The web UI that runs your scripts in one click (seen at 3000.22) ships 3000.23 on Dec 2: 7 vulnerabilities fixed, one critical (API reachable without login when guests had to sign in), plus a French translation and SBOMs. Found via the GitHub release.",
+    "url": "https://www.olivetin.app/",
+    "tags": [
+      "securite",
+      "pipeline",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — OliveTin/OliveTin 3000.23.0",
+      "label_en": "GitHub release — OliveTin/OliveTin 3000.23.0",
+      "url": "https://github.com/OliveTin/OliveTin/releases/tag/3000.23.0"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Snipe-IT 8.8.5",
+    "name_en": "Snipe-IT 8.8.5",
+    "summary": "L'inventaire de parc open source (vu en 8.8.4) passe en 8.8.5 le 2 déc : frise des 5 derniers événements sur les fiches matériel et utilisateur, champs masquables, file d'approbation pour les clients OAuth non autorisés. Trouvé via la release GitHub.",
+    "summary_en": "The open source asset inventory (seen at 8.8.4) reaches 8.8.5 on Dec 2: a timeline of the 5 latest events on asset and user pages, hideable fields, and an approval queue for non-allow-listed OAuth clients. Found via the GitHub release.",
+    "url": "https://snipeitapp.com/",
+    "tags": [
+      "inventaire",
+      "licences",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — snipe/snipe-it v8.8.5",
+      "label_en": "GitHub release — snipe/snipe-it v8.8.5",
+      "url": "https://github.com/snipe/snipe-it/releases/tag/v8.8.5"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "GLPI 12.0.3 (correctif de sécurité)",
+    "name_en": "GLPI 12.0.3 (security fix)",
+    "summary": "Le helpdesk et inventaire open source (vu en 12.0.2) publie le 2 déc la 12.0.3, release de sécurité : 5 failles hautes, dont un accès sans authentification aux identifiants des agents d'inventaire. 11.0.14 pour l'ancienne branche. Trouvé via la release GitHub.",
+    "summary_en": "The open source helpdesk and inventory (seen at 12.0.2) ships security release 12.0.3 on Dec 2: 5 high-severity fixes, including unauthenticated access to inventory agent credentials. 11.0.14 for the older branch. Found via the GitHub release.",
+    "url": "https://glpi-project.org/",
+    "tags": [
+      "securite",
+      "inventaire",
+      "helpdesk",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — glpi-project/glpi 12.0.3",
+      "label_en": "GitHub release — glpi-project/glpi 12.0.3",
+      "url": "https://github.com/glpi-project/glpi/releases/tag/12.0.3"
+    }
+  },
+  {
     "date": "2026-12-02",
     "name": "Warpgate 0.31.1",
     "name_en": "Warpgate 0.31.1",

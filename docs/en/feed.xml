@@ -5,8 +5,39 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OliveTin 3000.23.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-04-olivetin-3000-23-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-04-olivetin-3000-23-0</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The web UI that runs your scripts in one click (seen at 3000.22) ships 3000.23 on Dec 2: 7 vulnerabilities fixed, one critical (API reachable without login when guests had to sign in), plus a French translation and SBOMs. Found via the GitHub release.</description>
+      <category>securite</category>
+      <category>pipeline</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Snipe-IT 8.8.5</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-04-snipe-it-8-8-5</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-04-snipe-it-8-8-5</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The open source asset inventory (seen at 8.8.4) reaches 8.8.5 on Dec 2: a timeline of the 5 latest events on asset and user pages, hideable fields, and an approval queue for non-allow-listed OAuth clients. Found via the GitHub release.</description>
+      <category>inventaire</category>
+      <category>licences</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>GLPI 12.0.3 (security fix)</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-04-glpi-12-0-3-correctif-de-securite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-04-glpi-12-0-3-correctif-de-securite</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The open source helpdesk and inventory (seen at 12.0.2) ships security release 12.0.3 on Dec 2: 5 high-severity fixes, including unauthenticated access to inventory agent credentials. 11.0.14 for the older branch. Found via the GitHub release.</description>
+      <category>securite</category>
+      <category>inventaire</category>
+      <category>helpdesk</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>Warpgate 0.31.1</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-02-warpgate-0-31-1</link>
@@ -988,37 +1019,6 @@
       <description>Free, FSL licensed (MIT after 2 years): the parallel-branch Git client ships 0.23.0 on Oct 27. It works in any repo with no setup, handles Git worktrees (GUI and the but CLI) and speeds up Git LFS repos. Found via the GitHub release.</description>
       <category>terminal</category>
       <category>pipeline</category>
-    </item>
-    <item>
-      <title>Uptime Kuma 2.5.8</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-28-uptime-kuma-2-5-8</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-28-uptime-kuma-2-5-8</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>A security update to apply: 2.5.8 (Oct 26) of the self-hosted uptime monitor fixes an admin-only remote code execution flaw and turns the never-reliable TLS TCP monitors into plain TCP monitors. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Tactical RMM 1.6.1</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-27-tactical-rmm-1-6-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-27-tactical-rmm-1-6-1</guid>
-      <pubDate>Tue, 27 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The self-hosted RMM (source-available license) ships 1.6.0 then 1.6.1 (Oct 26-27): a native file browser with resumable transfers and no MeshCentral, a signed macOS agent, Debian 13 and Ubuntu 26.04 support. Found via the GitHub release.</description>
-      <category>deploiement</category>
-      <category>acces-distant</category>
-      <category>inventaire</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>nvidia_gpu_exporter 1.16.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-27-nvidia-gpu-exporter-1-16-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-27-nvidia-gpu-exporter-1-16-0</guid>
-      <pubDate>Tue, 27 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The Prometheus exporter for NVIDIA GPUs ships 1.16.0 (Oct 25): the NVML backend graduates out of experimental and reports clock throttling reasons (board limit, reliability). Handy for watching render farm GPUs. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>render-farm</category>
-      <category>self-hosting</category>
     </item>
   </channel>
 </rss>
