@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-06 | Sync-in 2.7.0 | stockage, self-hosting | https://sync-in.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-sync-in-2-7-0 |
+| 2026-12-06 | ShellHub 0.32.2 | acces-distant, securite, self-hosting | https://shellhub.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-shellhub-0-32-2 |
+| 2026-12-06 | Atuin 18.26.0 | terminal, securite, self-hosting | https://atuin.sh/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-atuin-18-26-0 |
 | 2026-12-04 | OliveTin 3000.23.0 | securite, pipeline, self-hosting | https://www.olivetin.app/ | https://olanlive.github.io/revue-outils-it/#2026-12-04-olivetin-3000-23-0 |
 | 2026-12-04 | Snipe-IT 8.8.5 | inventaire, licences, self-hosting | https://snipeitapp.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-04-snipe-it-8-8-5 |
 | 2026-12-04 | GLPI 12.0.3 (correctif de sécurité) | securite, inventaire, helpdesk, self-hosting | https://glpi-project.org/ | https://olanlive.github.io/revue-outils-it/#2026-12-04-glpi-12-0-3-correctif-de-securite |

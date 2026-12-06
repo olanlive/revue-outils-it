@@ -5,8 +5,37 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sync-in 2.7.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-06-sync-in-2-7-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-06-sync-in-2-7-0</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The self-hosted file server (storage, sharing, sync, AGPL) ships 2.7.0 on Nov 30: chunked uploads that resume after a drop, plus a “keep both” option on conflicts. Handy for big production files. Found via Self-Host Weekly, Dec 4.</description>
+      <category>stockage</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>ShellHub 0.32.2</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-06-shellhub-0-32-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-06-shellhub-0-32-2</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open source SSH gateway to manage a Linux fleet from the browser without exposing SSH ports (agents, access policies, sessions). 0.32.2 (Dec 3) fixes agent keepalives; 0.32.1 cleanly replaces a recreated VM. Found via Self-Host Weekly, Dec 4.</description>
+      <category>acces-distant</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Atuin 18.26.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-06-atuin-18-26-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-06-atuin-18-26-0</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The synced shell history (seen at 18.25) moves to 18.26.0 on Dec 3: Ctrl-T on by default, JSON/NDJSON history output for your scripts, and more secrets redacted (cookies, API headers, URL parameters). Found via the GitHub release.</description>
+      <category>terminal</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>OliveTin 3000.23.0</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-04-olivetin-3000-23-0</link>
@@ -989,36 +1018,6 @@
       <category>pipeline</category>
       <category>securite</category>
       <category>self-hosting</category>
-    </item>
-    <item>
-      <title>FOG Project 1.6.0 RC-18</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-28-fog-project-1-6-0-rc-18</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-28-fog-project-1-6-0-rc-18</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>PXE disk image deployment ships RC-18 on Oct 27: a new Performance Test task times disk, network and decompression on the client without touching the disk, and FOS now checks the server’s TLS certificate. Found via the GitHub release.</description>
-      <category>deploiement</category>
-      <category>imaging</category>
-      <category>pxe</category>
-      <category>rc</category>
-    </item>
-    <item>
-      <title>CrowdSec 1.8.2</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-28-crowdsec-1-8-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-28-crowdsec-1-8-2</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>The collaborative security engine (MIT) ships 1.8.2 on Oct 26: rate limiting in its WAF, JavaScript bot detection rules distributed through the hub, a new cscli bot command and a faster engine. Found via the GitHub release.</description>
-      <category>securite</category>
-      <category>reseau</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>GitButler 0.23.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-28-gitbutler-0-23-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-28-gitbutler-0-23-0</guid>
-      <pubDate>Wed, 28 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Free, FSL licensed (MIT after 2 years): the parallel-branch Git client ships 0.23.0 on Oct 27. It works in any repo with no setup, handles Git worktrees (GUI and the but CLI) and speeds up Git LFS repos. Found via the GitHub release.</description>
-      <category>terminal</category>
-      <category>pipeline</category>
     </item>
   </channel>
 </rss>

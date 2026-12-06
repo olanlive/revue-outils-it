@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-06",
+    "name": "Sync-in 2.7.0",
+    "name_en": "Sync-in 2.7.0",
+    "summary": "Le serveur de fichiers auto-hébergé (stockage, partage, synchro, AGPL) sort la 2.7.0 le 30 nov : uploads découpés et reprenables après coupure, option « garder les deux » en cas de conflit. Pratique pour les gros fichiers de prod. Trouvé via Self-Host Weekly du 4 déc.",
+    "summary_en": "The self-hosted file server (storage, sharing, sync, AGPL) ships 2.7.0 on Nov 30: chunked uploads that resume after a drop, plus a “keep both” option on conflicts. Handy for big production files. Found via Self-Host Weekly, Dec 4.",
+    "url": "https://sync-in.com/",
+    "tags": [
+      "stockage",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 4 décembre 2026",
+      "label_en": "Self-Host Weekly — December 4, 2026",
+      "url": "https://selfh.st/weekly/2026-12-04/"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "ShellHub 0.32.2",
+    "name_en": "ShellHub 0.32.2",
+    "summary": "Passerelle SSH open source pour gérer un parc Linux depuis le navigateur, sans exposer de port SSH (agents, politiques d'accès, sessions). La 0.32.2 du 3 déc corrige les keepalives de l'agent ; la 0.32.1 remplace proprement une VM recréée. Trouvé via Self-Host Weekly du 4 déc.",
+    "summary_en": "Open source SSH gateway to manage a Linux fleet from the browser without exposing SSH ports (agents, access policies, sessions). 0.32.2 (Dec 3) fixes agent keepalives; 0.32.1 cleanly replaces a recreated VM. Found via Self-Host Weekly, Dec 4.",
+    "url": "https://shellhub.io/",
+    "tags": [
+      "acces-distant",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 4 décembre 2026 (Content Spotlight)",
+      "label_en": "Self-Host Weekly — December 4, 2026 (Content Spotlight)",
+      "url": "https://selfh.st/weekly/2026-12-04/"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "Atuin 18.26.0",
+    "name_en": "Atuin 18.26.0",
+    "summary": "L'historique shell synchronisé (vu en 18.25) passe en 18.26.0 le 3 déc : Ctrl-T activé par défaut, sortie JSON/NDJSON de l'historique pour tes scripts, et davantage de secrets masqués (cookies, en-têtes d'API, paramètres d'URL). Trouvé via la release GitHub.",
+    "summary_en": "The synced shell history (seen at 18.25) moves to 18.26.0 on Dec 3: Ctrl-T on by default, JSON/NDJSON history output for your scripts, and more secrets redacted (cookies, API headers, URL parameters). Found via the GitHub release.",
+    "url": "https://atuin.sh/",
+    "tags": [
+      "terminal",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — atuinsh/atuin v18.26.0",
+      "label_en": "GitHub release — atuinsh/atuin v18.26.0",
+      "url": "https://github.com/atuinsh/atuin/releases/tag/v18.26.0"
+    }
+  },
+  {
     "date": "2026-12-04",
     "name": "OliveTin 3000.23.0",
     "name_en": "OliveTin 3000.23.0",
