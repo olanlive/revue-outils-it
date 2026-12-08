@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-08 | Pangolin 1.28.0 | acces-distant, reseau, securite, self-hosting | https://pangolin.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-pangolin-1-28-0 |
+| 2026-12-08 | Syncthing 2.2.0-rc.1 | stockage, nas, self-hosting, rc | https://syncthing.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-syncthing-2-2-0-rc-1 |
+| 2026-12-08 | NetBird 0.85.0 | reseau, acces-distant, securite, self-hosting | https://netbird.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-netbird-0-85-0 |
 | 2026-12-06 | Sync-in 2.7.0 | stockage, self-hosting | https://sync-in.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-sync-in-2-7-0 |
 | 2026-12-06 | ShellHub 0.32.2 | acces-distant, securite, self-hosting | https://shellhub.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-shellhub-0-32-2 |
 | 2026-12-06 | Atuin 18.26.0 | terminal, securite, self-hosting | https://atuin.sh/ | https://olanlive.github.io/revue-outils-it/#2026-12-06-atuin-18-26-0 |

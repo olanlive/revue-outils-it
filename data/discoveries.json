@@ -1,5 +1,62 @@
 [
   {
+    "date": "2026-12-08",
+    "name": "Pangolin 1.28.0",
+    "name_en": "Pangolin 1.28.0",
+    "summary": "Le tunnel d'accès distant auto-hébergé passe en 1.28 (7 déc) : filtrage DNS des clients avec listes de blocage, alias CIDR contre les conflits de sous-réseaux, et fichiers de config créés avec des droits trop ouverts corrigés. Trouvé via la release GitHub.",
+    "summary_en": "The self-hosted remote access tunnel hits 1.28 (Dec 7): DNS filtering for clients with block lists, CIDR aliases to avoid subnet conflicts, and a fix for config files created with overly open permissions. Found via the GitHub release.",
+    "url": "https://pangolin.net/",
+    "tags": [
+      "acces-distant",
+      "reseau",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — fosrl/pangolin 1.28.0",
+      "label_en": "GitHub release — fosrl/pangolin 1.28.0",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.28.0"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Syncthing 2.2.0-rc.1",
+    "name_en": "Syncthing 2.2.0-rc.1",
+    "summary": "La synchro de fichiers pair à pair prépare la 2.2 (RC du 6 déc) : tu peux enfin plafonner la taille de la corbeille et du versioning simple, pratique pour ne pas saturer un NAS. Trouvé via la release GitHub.",
+    "summary_en": "The peer-to-peer file sync tool readies 2.2 (RC, Dec 6): you can finally cap the size of the trash can and simple versioning, handy to avoid filling up a NAS. Found via the GitHub release.",
+    "url": "https://syncthing.net/",
+    "tags": [
+      "stockage",
+      "nas",
+      "self-hosting",
+      "rc"
+    ],
+    "source": {
+      "label": "Release GitHub — syncthing/syncthing v2.2.0-rc.1",
+      "label_en": "GitHub release — syncthing/syncthing v2.2.0-rc.1",
+      "url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0-rc.1"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "NetBird 0.85.0",
+    "name_en": "NetBird 0.85.0",
+    "summary": "Le VPN maillé WireGuard auto-hébergeable sort la 0.85.0 (7 déc) avec un échange de clé post-quantique ML-KEM, expérimental et désactivé par défaut (netbird up --enable-pq-mlkem). Les deux pairs doivent être en 0.85. Trouvé via la release GitHub.",
+    "summary_en": "The self-hostable WireGuard mesh VPN ships 0.85.0 (Dec 7) with an experimental post-quantum ML-KEM key exchange, off by default (netbird up --enable-pq-mlkem). Both peers need 0.85. Found via the GitHub release.",
+    "url": "https://netbird.io/",
+    "tags": [
+      "reseau",
+      "acces-distant",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — netbirdio/netbird v0.85.0",
+      "label_en": "GitHub release — netbirdio/netbird v0.85.0",
+      "url": "https://github.com/netbirdio/netbird/releases/tag/v0.85.0"
+    }
+  },
+  {
     "date": "2026-12-06",
     "name": "Sync-in 2.7.0",
     "name_en": "Sync-in 2.7.0",

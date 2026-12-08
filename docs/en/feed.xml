@@ -5,8 +5,41 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pangolin 1.28.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-08-pangolin-1-28-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-08-pangolin-1-28-0</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The self-hosted remote access tunnel hits 1.28 (Dec 7): DNS filtering for clients with block lists, CIDR aliases to avoid subnet conflicts, and a fix for config files created with overly open permissions. Found via the GitHub release.</description>
+      <category>acces-distant</category>
+      <category>reseau</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Syncthing 2.2.0-rc.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-08-syncthing-2-2-0-rc-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-08-syncthing-2-2-0-rc-1</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The peer-to-peer file sync tool readies 2.2 (RC, Dec 6): you can finally cap the size of the trash can and simple versioning, handy to avoid filling up a NAS. Found via the GitHub release.</description>
+      <category>stockage</category>
+      <category>nas</category>
+      <category>self-hosting</category>
+      <category>rc</category>
+    </item>
+    <item>
+      <title>NetBird 0.85.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-08-netbird-0-85-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-08-netbird-0-85-0</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate>
+      <description>The self-hostable WireGuard mesh VPN ships 0.85.0 (Dec 7) with an experimental post-quantum ML-KEM key exchange, off by default (netbird up --enable-pq-mlkem). Both peers need 0.85. Found via the GitHub release.</description>
+      <category>reseau</category>
+      <category>acces-distant</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>Sync-in 2.7.0</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-06-sync-in-2-7-0</link>
@@ -986,37 +1019,6 @@
       <description>Already featured at 0.81.0, the self-hostable WireGuard mesh VPN ships on Oct 29 latency-aware HA routing that no longer drops SSH sessions, plus a readable `netbird status --table` for large networks. Found via the GitHub release.</description>
       <category>reseau</category>
       <category>acces-distant</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>GLPI 12.0.1 (security fix)</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-29-glpi-12-0-1-correctif-de-securite</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-29-glpi-12-0-1-correctif-de-securite</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Already featured at 12.0.0, the asset manager and helpdesk ships an Oct 28 security fix worth applying: a critical external authentication bypass, a privilege escalation and several XSS flaws fixed. Found via the GitHub release.</description>
-      <category>inventaire</category>
-      <category>helpdesk</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>OpenCloud 9.0.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-29-opencloud-9-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-29-opencloud-9-0-0</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 +0100</pubDate>
-      <description>This self-hosted file sharing platform ships 9.0 on Oct 27: email guest access with no account or password, single-use links and every access logged, plus tag search and HEIC/AVIF previews. Upgrade steps required. Found via the GitHub release.</description>
-      <category>stockage</category>
-      <category>self-hosting</category>
-      <category>securite</category>
-    </item>
-    <item>
-      <title>Woodpecker CI 3.20.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-10-29-woodpecker-ci-3-20-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-10-29-woodpecker-ci-3-20-0</guid>
-      <pubDate>Thu, 29 Oct 2026 09:00:00 +0100</pubDate>
-      <description>This lightweight self-hosted CI engine ships 3.20 on Oct 28 with a batch of hardening: agent token removed from the environment, bearer secrets no longer logged. Heads-up: backslashes in pipelines are no longer unescaped. Found via the GitHub release.</description>
-      <category>pipeline</category>
-      <category>securite</category>
       <category>self-hosting</category>
     </item>
   </channel>
