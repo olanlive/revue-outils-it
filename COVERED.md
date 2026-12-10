@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-10 | Backrest 1.15.0 | sauvegarde, self-hosting | https://github.com/garethgeorge/backrest | https://olanlive.github.io/revue-outils-it/#2026-12-10-backrest-1-15-0 |
+| 2026-12-10 | Fleet 5.0.0 | deploiement, inventaire | https://fleetdm.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-10-fleet-5-0-0 |
+| 2026-12-10 | UniGetUI 2027.1.0 | deploiement, inventaire | https://devolutions.net/unigetui/ | https://olanlive.github.io/revue-outils-it/#2026-12-10-unigetui-2027-1-0 |
 | 2026-12-08 | Pangolin 1.28.0 | acces-distant, reseau, securite, self-hosting | https://pangolin.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-pangolin-1-28-0 |
 | 2026-12-08 | Syncthing 2.2.0-rc.1 | stockage, nas, self-hosting, rc | https://syncthing.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-syncthing-2-2-0-rc-1 |
 | 2026-12-08 | NetBird 0.85.0 | reseau, acces-distant, securite, self-hosting | https://netbird.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-08-netbird-0-85-0 |

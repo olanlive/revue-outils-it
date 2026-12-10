@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-10",
+    "name": "Backrest 1.15.0",
+    "name_en": "Backrest 1.15.0",
+    "summary": "L'interface web de sauvegarde au-dessus de restic sort en 1.15.0 le 10 déc : elle découvre seule les conteneurs Docker et leurs volumes, peut les mettre en pause pendant la sauvegarde et accepte une config déclarative pour plusieurs machines. Trouvé via la release GitHub.",
+    "summary_en": "The web UI for restic backups ships 1.15.0 on Dec 10: it discovers Docker containers and their volumes on its own, can pause them during the backup and accepts a declarative config for several machines. Found via the GitHub release.",
+    "url": "https://github.com/garethgeorge/backrest",
+    "tags": [
+      "sauvegarde",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — garethgeorge/backrest v1.15.0",
+      "label_en": "GitHub release — garethgeorge/backrest v1.15.0",
+      "url": "https://github.com/garethgeorge/backrest/releases/tag/v1.15.0"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Fleet 5.0.0",
+    "name_en": "Fleet 5.0.0",
+    "summary": "Version majeure (8 déc) de la gestion de parc vue en 4.95 : réinitialisation à distance des postes Windows pour les réattribuer et générateur de profils de configuration en langage naturel. Attention, les teams deviennent des fleets et l'API change. Trouvé via la release GitHub.",
+    "summary_en": "Major release (Dec 8) of the device management platform covered at 4.95: remote reset of Windows hosts to reassign them and a plain-English configuration profile builder. Careful, teams become fleets and the API changes. Found via the GitHub release.",
+    "url": "https://fleetdm.com/",
+    "tags": [
+      "deploiement",
+      "inventaire"
+    ],
+    "source": {
+      "label": "Release GitHub — fleetdm/fleet fleet-v5.0.0",
+      "label_en": "GitHub release — fleetdm/fleet fleet-v5.0.0",
+      "url": "https://github.com/fleetdm/fleet/releases/tag/fleet-v5.0.0"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "UniGetUI 2027.1.0",
+    "name_en": "UniGetUI 2027.1.0",
+    "summary": "Le front graphique de WinGet, Chocolatey et Scoop sort en 2027.1.0 le 9 déc : il gère aussi le Microsoft Store et les outils Python via uv, et quand une mise à jour bloque il te nomme le programme qui tient les fichiers et propose de le fermer. Trouvé via la release GitHub.",
+    "summary_en": "The GUI for WinGet, Chocolatey and Scoop ships 2027.1.0 on Dec 9: it now also handles the Microsoft Store and Python tools via uv, and when an update is blocked it names the program holding the files and offers to close it. Found via the GitHub release.",
+    "url": "https://devolutions.net/unigetui/",
+    "tags": [
+      "deploiement",
+      "inventaire"
+    ],
+    "source": {
+      "label": "Release GitHub — Devolutions/UniGetUI v2027.1.0",
+      "label_en": "GitHub release — Devolutions/UniGetUI v2027.1.0",
+      "url": "https://github.com/Devolutions/UniGetUI/releases/tag/v2027.1.0"
+    }
+  },
+  {
     "date": "2026-12-08",
     "name": "Pangolin 1.28.0",
     "name_en": "Pangolin 1.28.0",

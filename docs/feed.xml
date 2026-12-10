@@ -5,8 +5,35 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Backrest 1.15.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-10-backrest-1-15-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-10-backrest-1-15-0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>L'interface web de sauvegarde au-dessus de restic sort en 1.15.0 le 10 déc : elle découvre seule les conteneurs Docker et leurs volumes, peut les mettre en pause pendant la sauvegarde et accepte une config déclarative pour plusieurs machines. Trouvé via la release GitHub.</description>
+      <category>sauvegarde</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Fleet 5.0.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-10-fleet-5-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-10-fleet-5-0-0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Version majeure (8 déc) de la gestion de parc vue en 4.95 : réinitialisation à distance des postes Windows pour les réattribuer et générateur de profils de configuration en langage naturel. Attention, les teams deviennent des fleets et l'API change. Trouvé via la release GitHub.</description>
+      <category>deploiement</category>
+      <category>inventaire</category>
+    </item>
+    <item>
+      <title>UniGetUI 2027.1.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-10-unigetui-2027-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-10-unigetui-2027-1-0</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le front graphique de WinGet, Chocolatey et Scoop sort en 2027.1.0 le 9 déc : il gère aussi le Microsoft Store et les outils Python via uv, et quand une mise à jour bloque il te nomme le programme qui tient les fichiers et propose de le fermer. Trouvé via la release GitHub.</description>
+      <category>deploiement</category>
+      <category>inventaire</category>
+    </item>
     <item>
       <title>Pangolin 1.28.0</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-08-pangolin-1-28-0</link>
@@ -989,36 +1016,6 @@
       <description>Interface web open source (AGPL) pour automatiser tes sauvegardes restic : la 0.44.0 du 31 oct masque les identifiants chiffrés dans l'API, permet le miroir entre dépôts SFTP et embarque rclone 1.75.2. Trouvé via la release GitHub.</description>
       <category>sauvegarde</category>
       <category>nas</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Duplicati 2.4.1.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-30-duplicati-2-4-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-30-duplicati-2-4-1-0</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Déjà vu en 2.4.0.1, l'outil de sauvegarde chiffrée sort le 29 oct une stable qui ajoute des tests de restauration automatiques après backup et des sauvegardes incrémentales de Microsoft 365 et Google Workspace. Trouvé via la release GitHub.</description>
-      <category>sauvegarde</category>
-      <category>nas</category>
-      <category>s3</category>
-    </item>
-    <item>
-      <title>Icinga 2 2.16.6</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-30-icinga-2-2-16-6</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-30-icinga-2-2-16-6</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Le moteur de supervision open source sort le 28 oct un correctif de sécurité à appliquer : injection de commandes via les scripts de notification mail par défaut, crash du démon et fuites d'infos via l'API corrigés. Trouvé via la release GitHub.</description>
-      <category>monitoring</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>NetBird 0.82.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-30-netbird-0-82-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-30-netbird-0-82-0</guid>
-      <pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Déjà vu en 0.81.0, le VPN maillé WireGuard auto-hébergeable sort le 29 oct un routage haute dispo qui suit la latence sans couper les sessions SSH, et un `netbird status --table` lisible sur les gros réseaux. Trouvé via la release GitHub.</description>
-      <category>reseau</category>
-      <category>acces-distant</category>
       <category>self-hosting</category>
     </item>
   </channel>
