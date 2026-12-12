@@ -5,8 +5,40 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FOG Project 1.7.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-12-fog-project-1-7-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-12-fog-project-1-7-1</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le serveur d'imaging PXE passe en 1.7 (1.7.0 le 10 déc, 1.7.1 le 11) : mises à jour firmware via LVFS, santé des disques avant déploiement, vérif d'intégrité des images, déploiement HTTPS sans NFS et 4 failles corrigées. Trouvé via la release GitHub.</description>
+      <category>deploiement</category>
+      <category>imaging</category>
+      <category>pxe</category>
+      <category>securite</category>
+    </item>
+    <item>
+      <title>ShellHub 0.33.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-12-shellhub-0-33-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-12-shellhub-0-33-0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>L'accès SSH centralisé vu en 0.32.2 sort en 0.33.0 le 11 déc : les terminaux web survivent 24 h à une coupure ou un rechargement, clé d'hôte Ed25519 et agent capable de passer par un proxy HTTP ou SOCKS5. Trouvé via la release GitHub.</description>
+      <category>acces-distant</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Ctrl-Alt-Help Desk 1.1.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-12-ctrl-alt-help-desk-1-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-12-ctrl-alt-help-desk-1-1-0</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Helpdesk IT auto-hébergé (MIT, 1 conteneur SQLite) relié à Snipe-IT et Teams ; la 1.1.0 du 12 déc ajoute catalogue de services et suivi d'expiration des domaines et certificats. Projet jeune, en partie testé sur maquettes. Trouvé via Self-Host Weekly du 11 déc.</description>
+      <category>helpdesk</category>
+      <category>inventaire</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Backrest 1.15.0</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-10-backrest-1-15-0</link>
@@ -985,37 +1017,6 @@
       <description>Le serveur d'identité open source (LDAP, OAuth2, comptes Unix pour les postes Linux) sort la 1.12.0 le 1er nov : inscription des comptes en libre-service, correctif LDAP de gravité moyenne et interface d'admin revue. Trouvé via la release GitHub.</description>
       <category>securite</category>
       <category>deploiement</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Stalwart 1.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-31-stalwart-1-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-31-stalwart-1-0</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Le serveur mail et collaboratif open source (AGPL, IMAP, JMAP, SMTP, CalDAV) passe en 1.0 stable le 26 oct avec un schéma de base figé, puis en 1.0.1 le 28 oct avec des exports Prometheus et OpenTelemetry. Trouvé via Self-Host Weekly du 30 oct.</description>
-      <category>self-hosting</category>
-      <category>monitoring</category>
-      <category>securite</category>
-    </item>
-    <item>
-      <title>Tailscale 1.104.4 (correctif SSH)</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-31-tailscale-1-104-4-correctif-ssh</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-31-tailscale-1-104-4-correctif-ssh</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Freemium, client open source : le VPN maillé publie le 28 oct la 1.104.4, qui corrige les failles de Tailscale SSH révélées par le rapport « Tailworm ». À déployer vite si tu l'utilises pour l'accès aux postes. Trouvé via Self-Host Weekly du 30 oct.</description>
-      <category>freemium</category>
-      <category>reseau</category>
-      <category>acces-distant</category>
-      <category>securite</category>
-    </item>
-    <item>
-      <title>Zerobyte 0.44.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-10-31-zerobyte-0-44-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-10-31-zerobyte-0-44-0</guid>
-      <pubDate>Sat, 31 Oct 2026 09:00:00 +0100</pubDate>
-      <description>Interface web open source (AGPL) pour automatiser tes sauvegardes restic : la 0.44.0 du 31 oct masque les identifiants chiffrés dans l'API, permet le miroir entre dépôts SFTP et embarque rclone 1.75.2. Trouvé via la release GitHub.</description>
-      <category>sauvegarde</category>
-      <category>nas</category>
       <category>self-hosting</category>
     </item>
   </channel>

@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-12 | FOG Project 1.7.1 | deploiement, imaging, pxe, securite | https://fogproject.org/ | https://olanlive.github.io/revue-outils-it/#2026-12-12-fog-project-1-7-1 |
+| 2026-12-12 | ShellHub 0.33.0 | acces-distant, securite, self-hosting | https://shellhub.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-12-shellhub-0-33-0 |
+| 2026-12-12 | Ctrl-Alt-Help Desk 1.1.0 | helpdesk, inventaire, self-hosting, emerging | https://github.com/mattallen1988-oss/ctrl-alt-help-desk | https://olanlive.github.io/revue-outils-it/#2026-12-12-ctrl-alt-help-desk-1-1-0 |
 | 2026-12-10 | Backrest 1.15.0 | sauvegarde, self-hosting | https://github.com/garethgeorge/backrest | https://olanlive.github.io/revue-outils-it/#2026-12-10-backrest-1-15-0 |
 | 2026-12-10 | Fleet 5.0.0 | deploiement, inventaire | https://fleetdm.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-10-fleet-5-0-0 |
 | 2026-12-10 | UniGetUI 2027.1.0 | deploiement, inventaire | https://devolutions.net/unigetui/ | https://olanlive.github.io/revue-outils-it/#2026-12-10-unigetui-2027-1-0 |

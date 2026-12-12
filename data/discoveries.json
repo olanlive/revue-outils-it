@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-12",
+    "name": "FOG Project 1.7.1",
+    "name_en": "FOG Project 1.7.1",
+    "summary": "Le serveur d'imaging PXE passe en 1.7 (1.7.0 le 10 déc, 1.7.1 le 11) : mises à jour firmware via LVFS, santé des disques avant déploiement, vérif d'intégrité des images, déploiement HTTPS sans NFS et 4 failles corrigées. Trouvé via la release GitHub.",
+    "summary_en": "The PXE imaging server moves to 1.7 (1.7.0 on Dec 10, 1.7.1 on Dec 11): LVFS firmware updates, disk health checks before deploy, image integrity checks, HTTPS deploy without NFS and 4 security fixes. Found via the GitHub release.",
+    "url": "https://fogproject.org/",
+    "tags": [
+      "deploiement",
+      "imaging",
+      "pxe",
+      "securite"
+    ],
+    "source": {
+      "label": "Release GitHub — FOGProject/fogproject 1.7.1",
+      "label_en": "GitHub release — FOGProject/fogproject 1.7.1",
+      "url": "https://github.com/FOGProject/fogproject/releases/tag/1.7.1"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "ShellHub 0.33.0",
+    "name_en": "ShellHub 0.33.0",
+    "summary": "L'accès SSH centralisé vu en 0.32.2 sort en 0.33.0 le 11 déc : les terminaux web survivent 24 h à une coupure ou un rechargement, clé d'hôte Ed25519 et agent capable de passer par un proxy HTTP ou SOCKS5. Trouvé via la release GitHub.",
+    "summary_en": "The centralized SSH access tool covered at 0.32.2 ships 0.33.0 on Dec 11: web terminals survive a dropped connection or reload for 24 h, an Ed25519 host key and an agent that can go through an HTTP or SOCKS5 proxy. Found via the GitHub release.",
+    "url": "https://shellhub.io/",
+    "tags": [
+      "acces-distant",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — shellhub-io/shellhub v0.33.0",
+      "label_en": "GitHub release — shellhub-io/shellhub v0.33.0",
+      "url": "https://github.com/shellhub-io/shellhub/releases/tag/v0.33.0"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "Ctrl-Alt-Help Desk 1.1.0",
+    "name_en": "Ctrl-Alt-Help Desk 1.1.0",
+    "summary": "Helpdesk IT auto-hébergé (MIT, 1 conteneur SQLite) relié à Snipe-IT et Teams ; la 1.1.0 du 12 déc ajoute catalogue de services et suivi d'expiration des domaines et certificats. Projet jeune, en partie testé sur maquettes. Trouvé via Self-Host Weekly du 11 déc.",
+    "summary_en": "Self-hosted IT help desk (MIT, one SQLite container) wired to Snipe-IT and Teams; 1.1.0 on Dec 12 adds a service catalog and domain and certificate expiry tracking. Young project, partly tested against mocks. Found via Self-Host Weekly of Dec 11.",
+    "url": "https://github.com/mattallen1988-oss/ctrl-alt-help-desk",
+    "tags": [
+      "helpdesk",
+      "inventaire",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 11 décembre 2026",
+      "label_en": "Self-Host Weekly — December 11, 2026",
+      "url": "https://selfh.st/weekly/2026-12-11/"
+    }
+  },
+  {
     "date": "2026-12-10",
     "name": "Backrest 1.15.0",
     "name_en": "Backrest 1.15.0",
