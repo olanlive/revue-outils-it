@@ -5,8 +5,38 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MyXterm 0.1.2</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-14-myxterm-0-1-2</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-14-myxterm-0-1-2</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Client SSH/SFTP/RDP/VNC/série open source en Rust (Win, Mac, Linux), façon MobaXterm. La 0.1.2 du 12 déc corrige la souris dans htop/vim/tmux, les jump hosts de ~/.ssh/config et le RDP avec licences RDS. Trouvé via Mastodon, @adramelech.</description>
+      <category>acces-distant</category>
+      <category>terminal</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>repass 0.1.5</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-14-repass-0-1-5</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-14-repass-0-1-5</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Partage auto-hébergé de secrets et fichiers (100 Mo) chiffrés dans le navigateur ou en CLI : le serveur ne voit que du chiffré. Lien à usage unique, mot de passe, OIDC, journal d'audit, un seul binaire Go. 0.1.5 le 9 déc. Trouvé via Self-Host Weekly du 11 déc.</description>
+      <category>securite</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Platen 0.1.3</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-14-platen-0-1-3</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-14-platen-0-1-3</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Un binaire Go qui pilote imprimante et scanner réseau (IPP/eSCL) sans CUPS ni pilotes : interface web, API REST, serveur MCP, scan vers Paperless-ngx. Encore jeune (0.1.3 du 12 nov, testé sur un modèle). Trouvé via Self-Host Weekly du 11 déc.</description>
+      <category>reseau</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>FOG Project 1.7.1</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-12-fog-project-1-7-1</link>
@@ -986,37 +1016,6 @@
       <category>monitoring</category>
       <category>stockage</category>
       <category>nas</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>bottom 0.15.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-01-bottom-0-15-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-01-bottom-0-15-0</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le moniteur système open source en terminal (btm) passe en 0.15.0 le 1er nov : premier suivi GPU Intel par processus sous Linux, colonne swap, et il ne réveille plus les GPU NVIDIA en veille pour lire leurs stats. Trouvé via la release GitHub.</description>
-      <category>terminal</category>
-      <category>monitoring</category>
-      <category>render-farm</category>
-    </item>
-    <item>
-      <title>Wazuh 5.0.0 RC2</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-01-wazuh-5-0-0-rc2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-01-wazuh-5-0-0-rc2</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Déjà vu le 17 oct en 4.14.9 : la plateforme open source de sécurité (SIEM/XDR) publie le 30 oct la RC2 de sa 5.0, avec agents en HTTPS, nouveau moteur d'analyse, cluster par défaut et CVSS v4. À tester hors prod. Trouvé via la release GitHub.</description>
-      <category>securite</category>
-      <category>monitoring</category>
-      <category>self-hosting</category>
-      <category>rc</category>
-    </item>
-    <item>
-      <title>Kanidm 1.12.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-01-kanidm-1-12-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-01-kanidm-1-12-0</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le serveur d'identité open source (LDAP, OAuth2, comptes Unix pour les postes Linux) sort la 1.12.0 le 1er nov : inscription des comptes en libre-service, correctif LDAP de gravité moyenne et interface d'admin revue. Trouvé via la release GitHub.</description>
-      <category>securite</category>
-      <category>deploiement</category>
       <category>self-hosting</category>
     </item>
   </channel>

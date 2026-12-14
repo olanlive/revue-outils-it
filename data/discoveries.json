@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-14",
+    "name": "MyXterm 0.1.2",
+    "name_en": "MyXterm 0.1.2",
+    "summary": "Client SSH/SFTP/RDP/VNC/série open source en Rust (Win, Mac, Linux), façon MobaXterm. La 0.1.2 du 12 déc corrige la souris dans htop/vim/tmux, les jump hosts de ~/.ssh/config et le RDP avec licences RDS. Trouvé via Mastodon, @adramelech.",
+    "summary_en": "Open source SSH/SFTP/RDP/VNC/serial client in Rust (Win, Mac, Linux), MobaXterm-style. 0.1.2 (Dec 12) fixes the mouse in htop/vim/tmux, ~/.ssh/config jump hosts and RDP to servers with RDS licensing. Found via Mastodon, @adramelech.",
+    "url": "https://github.com/adramelech/MyXterm",
+    "tags": [
+      "acces-distant",
+      "terminal",
+      "emerging"
+    ],
+    "source": {
+      "label": "Mastodon — @adramelech@mastodon.social",
+      "label_en": "Mastodon — @adramelech@mastodon.social",
+      "url": "https://mastodon.social/@adramelech/117773901709622300"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "repass 0.1.5",
+    "name_en": "repass 0.1.5",
+    "summary": "Partage auto-hébergé de secrets et fichiers (100 Mo) chiffrés dans le navigateur ou en CLI : le serveur ne voit que du chiffré. Lien à usage unique, mot de passe, OIDC, journal d'audit, un seul binaire Go. 0.1.5 le 9 déc. Trouvé via Self-Host Weekly du 11 déc.",
+    "summary_en": "Self-hosted sharing of secrets and files (100 MB) encrypted in the browser or CLI: the server only sees ciphertext. One-time links, password, OIDC, audit log, single Go binary. 0.1.5 on Dec 9. Found via Self-Host Weekly (Dec 11).",
+    "url": "https://github.com/evici/repass",
+    "tags": [
+      "securite",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 11 décembre 2026",
+      "label_en": "Self-Host Weekly — 11 December 2026",
+      "url": "https://selfh.st/weekly/2026-12-11/"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Platen 0.1.3",
+    "name_en": "Platen 0.1.3",
+    "summary": "Un binaire Go qui pilote imprimante et scanner réseau (IPP/eSCL) sans CUPS ni pilotes : interface web, API REST, serveur MCP, scan vers Paperless-ngx. Encore jeune (0.1.3 du 12 nov, testé sur un modèle). Trouvé via Self-Host Weekly du 11 déc.",
+    "summary_en": "A Go binary that drives a network printer and scanner (IPP/eSCL) without CUPS or drivers: web UI, REST API, MCP server, scan to Paperless-ngx. Still young (0.1.3 from Nov 12, tested on one model). Found via Self-Host Weekly (Dec 11).",
+    "url": "https://github.com/giovannirco/platen",
+    "tags": [
+      "reseau",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 11 décembre 2026",
+      "label_en": "Self-Host Weekly — 11 December 2026",
+      "url": "https://selfh.st/weekly/2026-12-11/"
+    }
+  },
+  {
     "date": "2026-12-12",
     "name": "FOG Project 1.7.1",
     "name_en": "FOG Project 1.7.1",

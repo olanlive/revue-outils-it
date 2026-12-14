@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-14 | MyXterm 0.1.2 | acces-distant, terminal, emerging | https://github.com/adramelech/MyXterm | https://olanlive.github.io/revue-outils-it/#2026-12-14-myxterm-0-1-2 |
+| 2026-12-14 | repass 0.1.5 | securite, self-hosting, emerging | https://github.com/evici/repass | https://olanlive.github.io/revue-outils-it/#2026-12-14-repass-0-1-5 |
+| 2026-12-14 | Platen 0.1.3 | reseau, self-hosting, emerging | https://github.com/giovannirco/platen | https://olanlive.github.io/revue-outils-it/#2026-12-14-platen-0-1-3 |
 | 2026-12-12 | FOG Project 1.7.1 | deploiement, imaging, pxe, securite | https://fogproject.org/ | https://olanlive.github.io/revue-outils-it/#2026-12-12-fog-project-1-7-1 |
 | 2026-12-12 | ShellHub 0.33.0 | acces-distant, securite, self-hosting | https://shellhub.io/ | https://olanlive.github.io/revue-outils-it/#2026-12-12-shellhub-0-33-0 |
 | 2026-12-12 | Ctrl-Alt-Help Desk 1.1.0 | helpdesk, inventaire, self-hosting, emerging | https://github.com/mattallen1988-oss/ctrl-alt-help-desk | https://olanlive.github.io/revue-outils-it/#2026-12-12-ctrl-alt-help-desk-1-1-0 |
