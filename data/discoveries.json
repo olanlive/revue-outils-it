@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-16",
+    "name": "Winutil 26.12.13",
+    "name_en": "Winutil 26.12.13",
+    "summary": "Utilitaire PowerShell open source (MIT) pour préparer un poste Windows : installation de logiciels, réglages, correctifs et mises à jour. La 26.12.13 du 13 déc remet WinDirStat et Krita au catalogue et affiche le chemin du log en cas d'erreur. Trouvé via la release GitHub.",
+    "summary_en": "Open source (MIT) PowerShell utility to set up a Windows PC: software installs, tweaks, fixes and updates. 26.12.13 (Dec 13) brings WinDirStat and Krita back to the catalog and shows the log path when a job fails. Found via the GitHub release.",
+    "url": "https://github.com/ChrisTitusTech/winutil",
+    "tags": [
+      "deploiement",
+      "terminal"
+    ],
+    "source": {
+      "label": "Release GitHub — ChrisTitusTech/winutil 26.12.13",
+      "label_en": "GitHub release — ChrisTitusTech/winutil 26.12.13",
+      "url": "https://github.com/ChrisTitusTech/winutil/releases/tag/26.12.13"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Just Dashboard 0.9.23",
+    "name_en": "Just Dashboard 0.9.23",
+    "summary": "Panneau auto-hébergé (AGPL) pour un seul serveur Linux : Docker, bases, proxy et TLS, terminal, fichiers, Git et sauvegardes, joignable par défaut via Tailscale. La 0.9.23 du 16 déc ajoute les scripts approuvés pour Just Hub. Trouvé via Show HN.",
+    "summary_en": "Self-hosted (AGPL) control panel for a single Linux server: Docker, databases, proxy and TLS, terminal, files, Git and backups, reachable over Tailscale by default. 0.9.23 (Dec 16) adds approved scripts for Just Hub. Found via Show HN.",
+    "url": "https://github.com/JustDashboard/Just-Dashboard",
+    "tags": [
+      "self-hosting",
+      "acces-distant",
+      "sauvegarde",
+      "emerging"
+    ],
+    "source": {
+      "label": "Show HN — Just Dashboard (14 déc 2026)",
+      "label_en": "Show HN — Just Dashboard (Dec 14, 2026)",
+      "url": "https://news.ycombinator.com/item?id=50885345"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Wazuh 5.0.0",
+    "name_en": "Wazuh 5.0.0",
+    "summary": "Version majeure finale (après la RC2 vue en nov) de la plateforme open source de sécurité des postes. La 5.0.0 du 15 déc passe le lien agents-manager en HTTPS, ajoute des jetons d'enrôlement à durée limitée et un nouveau moteur d'analyse. Trouvé via la release GitHub.",
+    "summary_en": "Final major release (after the RC2 seen in Nov) of the open source endpoint security platform. 5.0.0 (Dec 15) moves agent-manager traffic to HTTPS, adds time-limited enrollment tokens and a new analysis engine. Found via the GitHub release.",
+    "url": "https://github.com/wazuh/wazuh",
+    "tags": [
+      "securite",
+      "monitoring",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — wazuh/wazuh v5.0.0",
+      "label_en": "GitHub release — wazuh/wazuh v5.0.0",
+      "url": "https://github.com/wazuh/wazuh/releases/tag/v5.0.0"
+    }
+  },
+  {
     "date": "2026-12-14",
     "name": "MyXterm 0.1.2",
     "name_en": "MyXterm 0.1.2",

@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-16 | Winutil 26.12.13 | deploiement, terminal | https://github.com/ChrisTitusTech/winutil | https://olanlive.github.io/revue-outils-it/#2026-12-16-winutil-26-12-13 |
+| 2026-12-16 | Just Dashboard 0.9.23 | self-hosting, acces-distant, sauvegarde, emerging | https://github.com/JustDashboard/Just-Dashboard | https://olanlive.github.io/revue-outils-it/#2026-12-16-just-dashboard-0-9-23 |
+| 2026-12-16 | Wazuh 5.0.0 | securite, monitoring, self-hosting | https://github.com/wazuh/wazuh | https://olanlive.github.io/revue-outils-it/#2026-12-16-wazuh-5-0-0 |
 | 2026-12-14 | MyXterm 0.1.2 | acces-distant, terminal, emerging | https://github.com/adramelech/MyXterm | https://olanlive.github.io/revue-outils-it/#2026-12-14-myxterm-0-1-2 |
 | 2026-12-14 | repass 0.1.5 | securite, self-hosting, emerging | https://github.com/evici/repass | https://olanlive.github.io/revue-outils-it/#2026-12-14-repass-0-1-5 |
 | 2026-12-14 | Platen 0.1.3 | reseau, self-hosting, emerging | https://github.com/giovannirco/platen | https://olanlive.github.io/revue-outils-it/#2026-12-14-platen-0-1-3 |

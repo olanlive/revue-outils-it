@@ -5,8 +5,38 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Winutil 26.12.13</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-16-winutil-26-12-13</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-16-winutil-26-12-13</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open source (MIT) PowerShell utility to set up a Windows PC: software installs, tweaks, fixes and updates. 26.12.13 (Dec 13) brings WinDirStat and Krita back to the catalog and shows the log path when a job fails. Found via the GitHub release.</description>
+      <category>deploiement</category>
+      <category>terminal</category>
+    </item>
+    <item>
+      <title>Just Dashboard 0.9.23</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-16-just-dashboard-0-9-23</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-16-just-dashboard-0-9-23</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted (AGPL) control panel for a single Linux server: Docker, databases, proxy and TLS, terminal, files, Git and backups, reachable over Tailscale by default. 0.9.23 (Dec 16) adds approved scripts for Just Hub. Found via Show HN.</description>
+      <category>self-hosting</category>
+      <category>acces-distant</category>
+      <category>sauvegarde</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Wazuh 5.0.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-16-wazuh-5-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-16-wazuh-5-0-0</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Final major release (after the RC2 seen in Nov) of the open source endpoint security platform. 5.0.0 (Dec 15) moves agent-manager traffic to HTTPS, adds time-limited enrollment tokens and a new analysis engine. Found via the GitHub release.</description>
+      <category>securite</category>
+      <category>monitoring</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>MyXterm 0.1.2</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-14-myxterm-0-1-2</link>
@@ -986,36 +1016,6 @@
       <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
       <description>The lightweight self-hosted Bitwarden server ships 1.37.5 on Nov 1 with two security fixes (website icons, emergency access), the bundled 2026.10.1 web vault and config validated at startup. Found via the GitHub release.</description>
       <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>nvidia_gpu_exporter 1.17.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-02-nvidia-gpu-exporter-1-17-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-02-nvidia-gpu-exporter-1-17-0</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Already seen at 1.16.0, the Prometheus exporter for NVIDIA GPUs ships 1.17.0 on Nov 2: native NVML backend on Windows, per-process metrics, NVLink, a health endpoint and encoder/decoder panels. Handy for a mixed render farm. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>render-farm</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>chezmoi 2.74.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-02-chezmoi-2-74-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-02-chezmoi-2-74-0</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The open source dotfiles manager that syncs your shell and tool config across all your machines ships 2.74.0 on Nov 1: KeePassXC/YubiKey, gopass and 1Password Connect integrations plus the ssh and docker commands are now stable. Found via the GitHub release.</description>
-      <category>terminal</category>
-      <category>deploiement</category>
-    </item>
-    <item>
-      <title>Scrutiny 0.10.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-01-scrutiny-0-10-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-01-scrutiny-0-10-0</guid>
-      <pubDate>Sun, 01 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The open source SMART dashboard for your NAS and server drives ships 0.10.0 on Nov 1: alerts when a machine stops sending readings, editable drive names, and total bytes read/written per drive. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>stockage</category>
-      <category>nas</category>
       <category>self-hosting</category>
     </item>
   </channel>
