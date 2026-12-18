@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-18",
+    "name": "Scrutiny 0.11.0",
+    "name_en": "Scrutiny 0.11.0",
+    "summary": "Suivi S.M.A.R.T. open source (MIT) de tes disques (déjà vu le 1er nov). La 0.11.0 du 16 déc ajoute des seuils personnalisés par disque (ATA/NVMe/SCSI, marqués PASSED*) et un guide TrueNAS SCALE qui survit aux mises à jour. Trouvé via la release GitHub.",
+    "summary_en": "Open source (MIT) S.M.A.R.T. drive health monitor (seen Nov 1). 0.11.0 (Dec 16) adds per-device attribute threshold overrides (ATA/NVMe/SCSI, shown as PASSED*) and a TrueNAS SCALE collector guide that survives updates. Found via the GitHub release.",
+    "url": "https://github.com/AnalogJ/scrutiny",
+    "tags": [
+      "stockage",
+      "nas",
+      "monitoring",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — AnalogJ/scrutiny v0.11.0",
+      "label_en": "GitHub release — AnalogJ/scrutiny v0.11.0",
+      "url": "https://github.com/AnalogJ/scrutiny/releases/tag/v0.11.0"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "BackupZit 0.77.1",
+    "name_en": "BackupZit 0.77.1",
+    "summary": "Sauvegarde auto-hébergée (AGPL-3.0) pour Windows/Linux, Proxmox VE, Hyper-V et NAS (déduplication, bare-metal). La 0.77.1 du 15 déc ajoute Discord/ntfy/Gotify/Telegram, les dates localisées et la vérif d'espace libre en restauration. Trouvé via la release GitHub.",
+    "summary_en": "Self-hosted backup (AGPL-3.0) for Windows/Linux PCs, Proxmox VE, Hyper-V and NAS with deduplication and bare-metal recovery. 0.77.1 (Dec 15) adds Discord/ntfy/Gotify/Telegram alerts, localized dates and free-space restore checks. Found via the GitHub release.",
+    "url": "https://backupzit.com/",
+    "tags": [
+      "sauvegarde",
+      "nas",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Release GitHub — Max-Zit/backupzit v0.77.1",
+      "label_en": "GitHub release — Max-Zit/backupzit v0.77.1",
+      "url": "https://github.com/Max-Zit/backupzit/releases/tag/v0.77.1"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "Headscale 0.30.0-alpha.1",
+    "name_en": "Headscale 0.30.0-alpha.1",
+    "summary": "Serveur de contrôle Tailscale auto-hébergé (déjà vu le 5 nov). L'alpha 0.30.0 du 17 déc expose l'API Tailscale (Terraform/K8s compatibles), ajoute OAuth, tailscale cert/serve en HTTPS et l'approbation admin (alpha, breaking changes). Trouvé via la release GitHub.",
+    "summary_en": "Self-hosted Tailscale control server (seen Nov 5). 0.30.0-alpha.1 (Dec 17) serves the Tailscale API (Terraform/K8s compatible), adds OAuth clients, tailscale cert/serve HTTPS and admin device approval (alpha, breaking changes). Found via the GitHub release.",
+    "url": "https://headscale.net/",
+    "tags": [
+      "reseau",
+      "acces-distant",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — juanfont/headscale v0.30.0-alpha.1",
+      "label_en": "GitHub release — juanfont/headscale v0.30.0-alpha.1",
+      "url": "https://github.com/juanfont/headscale/releases/tag/v0.30.0-alpha.1"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "XPipe 25.4",
+    "name_en": "XPipe 25.4",
+    "summary": "Hub de connexion bureau (freemium, cœur Apache-2.0) pour piloter SSH, RDP Windows, Docker et VM Proxmox sans agent distant. La 25.4 du 17 déc ajoute le plein écran sur les sessions RDP ancrées et corrige les droits de clés SSH Windows. Trouvé via la release GitHub.",
+    "summary_en": "Desktop connection hub (freemium, Apache-2.0 core) to manage SSH, Windows RDP, Docker and Proxmox VMs without remote agents. 25.4 (Dec 17) adds fullscreen toggle for docked Windows RDP sessions and fixes Windows SSH key permissions. Found via the GitHub release.",
+    "url": "https://xpipe.io/",
+    "tags": [
+      "freemium",
+      "acces-distant",
+      "terminal"
+    ],
+    "source": {
+      "label": "Release GitHub — xpipe-io/xpipe 25.4",
+      "label_en": "GitHub release — xpipe-io/xpipe 25.4",
+      "url": "https://github.com/xpipe-io/xpipe/releases/tag/25.4"
+    }
+  },
+  {
     "date": "2026-12-16",
     "name": "Winutil 26.12.13",
     "name_en": "Winutil 26.12.13",

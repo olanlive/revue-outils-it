@@ -5,8 +5,50 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Scrutiny 0.11.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-18-scrutiny-0-11-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-18-scrutiny-0-11-0</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open source (MIT) S.M.A.R.T. drive health monitor (seen Nov 1). 0.11.0 (Dec 16) adds per-device attribute threshold overrides (ATA/NVMe/SCSI, shown as PASSED*) and a TrueNAS SCALE collector guide that survives updates. Found via the GitHub release.</description>
+      <category>stockage</category>
+      <category>nas</category>
+      <category>monitoring</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>BackupZit 0.77.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-18-backupzit-0-77-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-18-backupzit-0-77-1</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted backup (AGPL-3.0) for Windows/Linux PCs, Proxmox VE, Hyper-V and NAS with deduplication and bare-metal recovery. 0.77.1 (Dec 15) adds Discord/ntfy/Gotify/Telegram alerts, localized dates and free-space restore checks. Found via the GitHub release.</description>
+      <category>sauvegarde</category>
+      <category>nas</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Headscale 0.30.0-alpha.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-18-headscale-0-30-0-alpha-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-18-headscale-0-30-0-alpha-1</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted Tailscale control server (seen Nov 5). 0.30.0-alpha.1 (Dec 17) serves the Tailscale API (Terraform/K8s compatible), adds OAuth clients, tailscale cert/serve HTTPS and admin device approval (alpha, breaking changes). Found via the GitHub release.</description>
+      <category>reseau</category>
+      <category>acces-distant</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>XPipe 25.4</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-18-xpipe-25-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-18-xpipe-25-4</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Desktop connection hub (freemium, Apache-2.0 core) to manage SSH, Windows RDP, Docker and Proxmox VMs without remote agents. 25.4 (Dec 17) adds fullscreen toggle for docked Windows RDP sessions and fixes Windows SSH key permissions. Found via the GitHub release.</description>
+      <category>freemium</category>
+      <category>acces-distant</category>
+      <category>terminal</category>
+    </item>
     <item>
       <title>Winutil 26.12.13</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-16-winutil-26-12-13</link>
@@ -977,46 +1019,6 @@
       <category>reseau</category>
       <category>self-hosting</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>FOG Project 1.6.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-03-fog-project-1-6-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-03-fog-project-1-6-0</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>After 21 RCs, the open source PXE imaging and workstation deployment tool ships stable 1.6.0 on Nov 2: built-in roles and multi-site, LDAP/OIDC sign-in, API Bearer tokens, audit trail. One-way upgrade, back up first. Found via the GitHub release.</description>
-      <category>deploiement</category>
-      <category>imaging</category>
-      <category>pxe</category>
-    </item>
-    <item>
-      <title>Pulse 6.7.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-03-pulse-6-7-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-03-pulse-6-7-0</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The Proxmox monitoring dashboard reaches stable 6.7.0 on Nov 2: clearer Proxmox backups (restore points counted apart from failures), TrueNAS CORE metrics restored and config recovery that rejects incomplete backups. Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>virtualisation</category>
-      <category>nas</category>
-      <category>sauvegarde</category>
-    </item>
-    <item>
-      <title>ansible-core 2.22.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-03-ansible-core-2-22-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-03-ansible-core-2-22-0</guid>
-      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The fleet automation engine ships 2.22.0 on Nov 2: secrets (Vault passwords, no_log values) are now automatically masked in all output and logs. Python 3.15 supported, 3.12 dropped on the controller. Found via the GitHub release.</description>
-      <category>deploiement</category>
-      <category>pipeline</category>
-      <category>securite</category>
-    </item>
-    <item>
-      <title>Vaultwarden 1.37.5</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-02-vaultwarden-1-37-5</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-02-vaultwarden-1-37-5</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The lightweight self-hosted Bitwarden server ships 1.37.5 on Nov 1 with two security fixes (website icons, emergency access), the bundled 2026.10.1 web vault and config validated at startup. Found via the GitHub release.</description>
-      <category>securite</category>
-      <category>self-hosting</category>
     </item>
   </channel>
 </rss>
