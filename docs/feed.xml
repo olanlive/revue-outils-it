@@ -5,8 +5,49 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Erugo 0.5.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-20-erugo-0-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-20-erugo-0-5-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Partage de fichiers auto-hébergé open source (MIT), alternative à WeTransfer. La 0.5.0 du 13 déc ajoute l'aperçu et le téléchargement sélectif des partages multi-fichiers, la 2FA, les passkeys, des jetons API et les notifications. Trouvé via Self-Host Weekly.</description>
+      <category>stockage</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Cicada 1.0.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-20-cicada-1-0-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-20-cicada-1-0-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Gestionnaire open source (GPL-3.0) de secrets chiffrés et de fichiers de config pour tes serveurs et conteneurs. La 1.0.0 du 11 déc gère environnements, connecteurs Vault/OpenBao, templates synchronisés via Git et retours arrière. Trouvé via Self-Host Weekly.</description>
+      <category>secrets</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>hop 0.18.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-20-hop-0-18-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-20-hop-0-18-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>TUI/CLI multiplateforme qui regroupe tes hôtes SSH, shells, SFTP, tunnels et ProxyJump sur une connexion partagée. La 0.18.0 du 17 déc ajoute les dossiers dans la barre latérale avec un bastion (jump host) dédié par dossier. Trouvé via Terminal Trove.</description>
+      <category>gratuit</category>
+      <category>acces-distant</category>
+      <category>terminal</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Passky 10.3.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-20-passky-10-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-20-passky-10-3-0</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Gestionnaire de mots de passe auto-hébergé (EUPL-1.2) avec coffres chiffrés, passkeys, partage et apps desktop/mobile/iPhone. La 10.3.0 serveur du 15 déc étend les sessions liées à l'appareil à 30 jours même en changeant de réseau. Trouvé via awesome-selfhosted.</description>
+      <category>secrets</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>Scrutiny 0.11.0</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-18-scrutiny-0-11-0</link>
@@ -977,48 +1018,6 @@
       <category>terminal</category>
       <category>self-hosting</category>
       <category>securite</category>
-    </item>
-    <item>
-      <title>mise 2026.11.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-04-mise-2026-11-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-04-mise-2026-11-0</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le gestionnaire d'outils et de tâches sort sa 2026.11.0 le 3 nov : une tâche peut déclarer un « lock » pour attendre son tour sur une ressource unique (base de test, GPU), même entre terminaux. Lockfiles plus stricts, lis les ruptures. Trouvé via la release GitHub.</description>
-      <category>terminal</category>
-      <category>pipeline</category>
-      <category>render-farm</category>
-    </item>
-    <item>
-      <title>Caddy 2.11.8</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-04-caddy-2-11-8</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-04-caddy-2-11-8</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le serveur web et reverse proxy à HTTPS automatique publie le 4 nov une 2.11.8 de correctifs et de durcissement sécurité, conseillée si tu sers du PHP ou utilises {host} dans des chemins. Quelques ruptures de config à lire avant. Trouvé via la release GitHub.</description>
-      <category>reseau</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>PatchMon 2.1.7</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-04-patchmon-2-1-7</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-04-patchmon-2-1-7</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Le suivi des mises à jour de ton parc passe en 2.1.7 le 3 nov : le RDP survit au redémarrage de l'hôte, les correctifs Windows aux noms avec espaces se déploient, plus de doublons d'hôtes à la réinscription, Go 1.26.10 pour un correctif TLS. Trouvé via la release GitHub.</description>
-      <category>deploiement</category>
-      <category>securite</category>
-      <category>inventaire</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>DashBeam</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-04-dashbeam</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-04-dashbeam</guid>
-      <pubDate>Wed, 04 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Transfert de fichiers libre (AGPL) en pair-à-pair chiffré, sans cloud ni compte : dossiers de toute taille vérifiés BLAKE3, reprise après coupure, découverte sur le LAN, CLI et navigateur. Ajouté le 2 nov à awesome-selfhosted. Trouvé via awesome-selfhosted-data.</description>
-      <category>stockage</category>
-      <category>reseau</category>
-      <category>self-hosting</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

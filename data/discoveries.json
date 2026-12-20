@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-20",
+    "name": "Erugo 0.5.0",
+    "name_en": "Erugo 0.5.0",
+    "summary": "Partage de fichiers auto-hébergé open source (MIT), alternative à WeTransfer. La 0.5.0 du 13 déc ajoute l'aperçu et le téléchargement sélectif des partages multi-fichiers, la 2FA, les passkeys, des jetons API et les notifications. Trouvé via Self-Host Weekly.",
+    "summary_en": "Open source (MIT) self-hosted file-sharing platform (WeTransfer alternative). 0.5.0 (Dec 13) adds per-file preview and selective download on multi-file shares, 2FA, passkeys, personal API tokens, and share notifications. Found via Self-Host Weekly.",
+    "url": "https://erugo.app/",
+    "tags": [
+      "stockage",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 18 déc 2026",
+      "label_en": "Self-Host Weekly — Dec 18, 2026",
+      "url": "https://selfh.st/weekly/2026-12-18/"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Cicada 1.0.0",
+    "name_en": "Cicada 1.0.0",
+    "summary": "Gestionnaire open source (GPL-3.0) de secrets chiffrés et de fichiers de config pour tes serveurs et conteneurs. La 1.0.0 du 11 déc gère environnements, connecteurs Vault/OpenBao, templates synchronisés via Git et retours arrière. Trouvé via Self-Host Weekly.",
+    "summary_en": "Open source (GPL-3.0) manager for encrypted secrets and config files delivered to servers and containers. 1.0.0 (Dec 11) brings per-environment stores, Vault/OpenBao connectors, Git-synced templates with inline secrets, and rollbacks. Found via Self-Host Weekly.",
+    "url": "https://github.com/moghtech/cicada",
+    "tags": [
+      "secrets",
+      "securite",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 18 déc 2026",
+      "label_en": "Self-Host Weekly — Dec 18, 2026",
+      "url": "https://selfh.st/weekly/2026-12-18/"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "hop 0.18.0",
+    "name_en": "hop 0.18.0",
+    "summary": "TUI/CLI multiplateforme qui regroupe tes hôtes SSH, shells, SFTP, tunnels et ProxyJump sur une connexion partagée. La 0.18.0 du 17 déc ajoute les dossiers dans la barre latérale avec un bastion (jump host) dédié par dossier. Trouvé via Terminal Trove.",
+    "summary_en": "Cross-platform TUI/CLI for managing SSH hosts, shells, SFTP, port forwards and ProxyJump over a single shared connection. 0.18.0 (Dec 17) adds sidebar host folders, host ordering, and per-folder jump hosts. Found via Terminal Trove.",
+    "url": "https://github.com/p-arndt/hop",
+    "tags": [
+      "gratuit",
+      "acces-distant",
+      "terminal",
+      "emerging"
+    ],
+    "source": {
+      "label": "Terminal Trove — hop",
+      "label_en": "Terminal Trove — hop",
+      "url": "https://terminaltrove.com/hop/"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Passky 10.3.0",
+    "name_en": "Passky 10.3.0",
+    "summary": "Gestionnaire de mots de passe auto-hébergé (EUPL-1.2) avec coffres chiffrés, passkeys, partage et apps desktop/mobile/iPhone. La 10.3.0 serveur du 15 déc étend les sessions liées à l'appareil à 30 jours même en changeant de réseau. Trouvé via awesome-selfhosted.",
+    "summary_en": "Self-hosted password manager (EUPL-1.2) with encrypted vaults, passkeys, sharing, and desktop/mobile/iPhone apps. Server 10.3.0 (Dec 15) extends device-bound sessions up to 30 days across network changes and adds iOS/Safari support. Found via awesome-selfhosted.",
+    "url": "https://passky.org/",
+    "tags": [
+      "secrets",
+      "securite",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "awesome-selfhosted — PR #3407",
+      "label_en": "awesome-selfhosted — PR #3407",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data/pull/3407"
+    }
+  },
+  {
     "date": "2026-12-18",
     "name": "Scrutiny 0.11.0",
     "name_en": "Scrutiny 0.11.0",

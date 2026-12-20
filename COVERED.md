@@ -7,6 +7,10 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-20 | Erugo 0.5.0 | stockage, self-hosting | https://erugo.app/ | https://olanlive.github.io/revue-outils-it/#2026-12-20-erugo-0-5-0 |
+| 2026-12-20 | Cicada 1.0.0 | secrets, securite, self-hosting, emerging | https://github.com/moghtech/cicada | https://olanlive.github.io/revue-outils-it/#2026-12-20-cicada-1-0-0 |
+| 2026-12-20 | hop 0.18.0 | gratuit, acces-distant, terminal, emerging | https://github.com/p-arndt/hop | https://olanlive.github.io/revue-outils-it/#2026-12-20-hop-0-18-0 |
+| 2026-12-20 | Passky 10.3.0 | secrets, securite, self-hosting | https://passky.org/ | https://olanlive.github.io/revue-outils-it/#2026-12-20-passky-10-3-0 |
 | 2026-12-18 | Scrutiny 0.11.0 | stockage, nas, monitoring, self-hosting | https://github.com/AnalogJ/scrutiny | https://olanlive.github.io/revue-outils-it/#2026-12-18-scrutiny-0-11-0 |
 | 2026-12-18 | BackupZit 0.77.1 | sauvegarde, nas, self-hosting, emerging | https://backupzit.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-18-backupzit-0-77-1 |
 | 2026-12-18 | Headscale 0.30.0-alpha.1 | reseau, acces-distant, self-hosting | https://headscale.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-18-headscale-0-30-0-alpha-1 |
