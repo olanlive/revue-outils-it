@@ -5,8 +5,49 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ProxMenux 1.3.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-24-proxmenux-1-3-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-24-proxmenux-1-3-0</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Menu-driven toolkit and web dashboard (GPL-3.0) for Proxmox VE. 1.3.0 (Dec 21) spins up VMs in a minute from 8 cloud images or Linux/Windows templates, mirrors/replaces ZFS root pool disks, and adds Monitor plugins (EasyZFS, firewall). Found via GitHub homelab.</description>
+      <category>virtualisation</category>
+      <category>stockage</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Motty 0.5.4</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-24-motty-0-5-4</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-24-motty-0-5-4</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Native Go client (Apache-2.0, no webview, also via Docker web) combining SSH, SFTP, tunnels, VNC/RDP/SPICE and MCP. 0.5.4 (Dec 24) adds FTP/FTPS with FileZilla import, auto-start port forwards, and remote image clipboard sync. Found via GitHub homelab.</description>
+      <category>acces-distant</category>
+      <category>terminal</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Vaultwarden 1.38.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-24-vaultwarden-1-38-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-24-vaultwarden-1-38-0</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Rust Bitwarden-compatible server (AGPL-3.0, seen Nov 2). 1.38.0 (Dec 20) patches two security advisories and adds V2 account encryption, passkey login with PRF vault unlock, and email-verified restricted Sends. Found via the GitHub release.</description>
+      <category>secrets</category>
+      <category>securite</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Pulse 6.11.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-24-pulse-6-11-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-24-pulse-6-11-0</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted dashboard (MIT) for Proxmox VE, PBS, Docker, TrueNAS and vSphere (seen Nov 25). 6.11.0 (Dec 22) brings the live infra Map (hosts, storage, backups) and Libvirt/KVM &amp; XCP-ng VMs view to the stable channel. Found via the GitHub release.</description>
+      <category>monitoring</category>
+      <category>virtualisation</category>
+      <category>nas</category>
+      <category>sauvegarde</category>
+    </item>
     <item>
       <title>Erugo 0.5.0</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-20-erugo-0-5-0</link>
@@ -977,47 +1018,6 @@
       <category>monitoring</category>
       <category>terminal</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>rmlint 2.11.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-05-rmlint-2-11-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-05-rmlint-2-11-0</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The ultra-fast duplicate finder ships 2.11.0 on Nov 1 (“Evolving Echidna”): GUI/replay fixes, better macOS/FreeBSD. Handy to reclaim space on a studio NAS. Found via the GitHub release.</description>
-      <category>stockage</category>
-      <category>nas</category>
-      <category>terminal</category>
-    </item>
-    <item>
-      <title>Dozzle 11.4.1</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-05-dozzle-11-4-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-05-dozzle-11-4-1</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The real-time Docker log viewer reaches 11.4.1 on Nov 5: alerts when a newer image is available, a role to restrict updates, and safer host cleanup (keep=true). Found via the GitHub release.</description>
-      <category>monitoring</category>
-      <category>deploiement</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Headscale 0.29.7</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-05-headscale-0-29-7</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-05-headscale-0-29-7</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The open source Tailscale control server ships security 0.29.7 on Oct 30 (Anthropic scan + Tailworm report): DoS fixes, pair with Tailscale ≥1.104.4 on nodes. Found via the GitHub release.</description>
-      <category>reseau</category>
-      <category>acces-distant</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Atuin 18.24.5</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-05-atuin-18-24-5</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-05-atuin-18-24-5</guid>
-      <pubDate>Thu, 05 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Synced shell history ships 18.24.5 on Nov 4: dependency security fix (RUSTSEC-2026-0433), fuller preloaded search, more robust MCP and scripts. Found via the GitHub release.</description>
-      <category>terminal</category>
-      <category>self-hosting</category>
-      <category>securite</category>
     </item>
   </channel>
 </rss>

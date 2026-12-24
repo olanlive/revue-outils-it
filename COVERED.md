@@ -7,6 +7,10 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-24 | ProxMenux 1.3.0 | virtualisation, stockage, self-hosting | https://github.com/MacRimi/ProxMenux | https://olanlive.github.io/revue-outils-it/#2026-12-24-proxmenux-1-3-0 |
+| 2026-12-24 | Motty 0.5.4 | acces-distant, terminal, self-hosting | https://github.com/t8y2/motty | https://olanlive.github.io/revue-outils-it/#2026-12-24-motty-0-5-4 |
+| 2026-12-24 | Vaultwarden 1.38.0 | secrets, securite, self-hosting | https://github.com/dani-garcia/vaultwarden | https://olanlive.github.io/revue-outils-it/#2026-12-24-vaultwarden-1-38-0 |
+| 2026-12-24 | Pulse 6.11.0 | monitoring, virtualisation, nas, sauvegarde | https://pulserelay.pro/ | https://olanlive.github.io/revue-outils-it/#2026-12-24-pulse-6-11-0 |
 | 2026-12-20 | Erugo 0.5.0 | stockage, self-hosting | https://erugo.app/ | https://olanlive.github.io/revue-outils-it/#2026-12-20-erugo-0-5-0 |
 | 2026-12-20 | Cicada 1.0.0 | secrets, securite, self-hosting, emerging | https://github.com/moghtech/cicada | https://olanlive.github.io/revue-outils-it/#2026-12-20-cicada-1-0-0 |
 | 2026-12-20 | hop 0.18.0 | gratuit, acces-distant, terminal, emerging | https://github.com/p-arndt/hop | https://olanlive.github.io/revue-outils-it/#2026-12-20-hop-0-18-0 |
