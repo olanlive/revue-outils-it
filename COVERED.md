@@ -7,6 +7,10 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-26 | ServerBox 1.0.2209 | self-hosting, monitoring, virtualisation, acces-distant | https://github.com/lollipopkit/ServerBox | https://olanlive.github.io/revue-outils-it/#2026-12-26-serverbox-1-0-2209 |
+| 2026-12-26 | 1Panel 2.6.2 | self-hosting, deploiement, sauvegarde | https://github.com/1Panel-dev/1Panel | https://olanlive.github.io/revue-outils-it/#2026-12-26-1panel-2-6-2 |
+| 2026-12-26 | MeshCentral 1.3.3 | acces-distant, deploiement, securite, self-hosting | https://meshcentral.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-26-meshcentral-1-3-3 |
+| 2026-12-26 | virtnbdbackup 2.57 | sauvegarde, virtualisation | https://github.com/abbbi/virtnbdbackup | https://olanlive.github.io/revue-outils-it/#2026-12-26-virtnbdbackup-2-57 |
 | 2026-12-24 | ProxMenux 1.3.0 | virtualisation, stockage, self-hosting | https://github.com/MacRimi/ProxMenux | https://olanlive.github.io/revue-outils-it/#2026-12-24-proxmenux-1-3-0 |
 | 2026-12-24 | Motty 0.5.4 | acces-distant, terminal, self-hosting | https://github.com/t8y2/motty | https://olanlive.github.io/revue-outils-it/#2026-12-24-motty-0-5-4 |
 | 2026-12-24 | Vaultwarden 1.38.0 | secrets, securite, self-hosting | https://github.com/dani-garcia/vaultwarden | https://olanlive.github.io/revue-outils-it/#2026-12-24-vaultwarden-1-38-0 |
