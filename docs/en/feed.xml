@@ -5,8 +5,38 @@
     <link>https://olanlive.github.io/revue-outils-it/en/</link>
     <description>IT tools watch for a 3D studio — render farm, storage, backup, deployment, network, security — open source first.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>homelab-diagram 0.7.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-28-homelab-diagram-0-7-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-28-homelab-diagram-0-7-0</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Open source (MIT) browser editor for network diagrams that knows switch ports, VLANs and services. 0.7.0 (Dec 26) adds patch panels, several IPs per device, 48-port switches on two rows and a PNG/SVG export API. Found via GitHub topic homelab.</description>
+      <category>reseau</category>
+      <category>inventaire</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Periscope 1.0.0-preview.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-28-periscope-1-0-0-preview-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-28-periscope-1-0-0-preview-1</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted remote access (AGPL-3.0): RDP/VNC/SSH app for Android, Linux and Windows, GPU-encoding agent (NVENC, AMF…) and a Docker server with web console and bulk deployment. Preview released Dec 23, still to be tested. Found via Self-Host Weekly (Dec 26).</description>
+      <category>acces-distant</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>VaulTLS 1.5.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-28-vaultls-1-5-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-12-28-vaultls-1-5-0</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Self-hosted web app (GPL-3.0) to run an internal PKI and mTLS certificates. 1.5.0 (Dec 24) adds intermediate CAs, CA successors and IP addresses in server certificates, and fixes security issues (back up before migrating). Found via Self-Host Weekly (Dec 26).</description>
+      <category>securite</category>
+      <category>secrets</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>ServerBox 1.0.2209</title>
       <link>https://olanlive.github.io/revue-outils-it/en/#2026-12-26-serverbox-1-0-2209</link>
@@ -988,35 +1018,6 @@
       <category>sauvegarde</category>
       <category>self-hosting</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>OpenSSH 10.6p2</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-06-openssh-10-6p2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-06-openssh-10-6p2</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Critical fix on Nov 5 (“sshole”): on musl without PAM (Alpine), a ≥257-byte password could unlock a “*” account. Update and restart sshd. Found via the Alpine security advisory.</description>
-      <category>securite</category>
-      <category>acces-distant</category>
-    </item>
-    <item>
-      <title>Incus 7.6.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-06-incus-7-6-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-06-incus-7-6-0</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>The container/VM manager ships 7.6 on Oct 30: 18 security fixes (several critical — project isolation, paths, certificates) and performance for large clusters. Found via the GitHub release.</description>
-      <category>virtualisation</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>InvenTree 1.7.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/en/#2026-11-06-inventree-1-7-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/en/#2026-11-06-inventree-1-7-0</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Parts/stock inventory ERP reaches 1.7.0 on Nov 3: security fixes (exports, reports, sessions/tokens), edit history and a pricing role. Handy for studio hardware. Found via the GitHub release.</description>
-      <category>inventaire</category>
-      <category>securite</category>
-      <category>self-hosting</category>
     </item>
   </channel>
 </rss>

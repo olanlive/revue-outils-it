@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-28",
+    "name": "homelab-diagram 0.7.0",
+    "name_en": "homelab-diagram 0.7.0",
+    "summary": "Éditeur web open source (MIT) de schémas réseau qui connaît ports de switch, VLAN et services. La 0.7.0 du 26 déc ajoute les baies de brassage, plusieurs IP par machine, les switches 48 ports sur deux rangées et une API d'export PNG/SVG. Trouvé via GitHub homelab.",
+    "summary_en": "Open source (MIT) browser editor for network diagrams that knows switch ports, VLANs and services. 0.7.0 (Dec 26) adds patch panels, several IPs per device, 48-port switches on two rows and a PNG/SVG export API. Found via GitHub topic homelab.",
+    "url": "https://github.com/Goblinmine/homelab-diagram",
+    "tags": [
+      "reseau",
+      "inventaire",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "GitHub topic homelab",
+      "label_en": "GitHub topic homelab",
+      "url": "https://github.com/topics/homelab?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Periscope 1.0.0-preview.1",
+    "name_en": "Periscope 1.0.0-preview.1",
+    "summary": "Accès distant auto-hébergé (AGPL-3.0) : app RDP/VNC/SSH pour Android, Linux et Windows, agent à encodage GPU (NVENC, AMF…) et serveur Docker avec console web et déploiement en masse. Préversion publiée le 23 déc, encore à tester. Trouvé via Self-Host Weekly du 26 déc.",
+    "summary_en": "Self-hosted remote access (AGPL-3.0): RDP/VNC/SSH app for Android, Linux and Windows, GPU-encoding agent (NVENC, AMF…) and a Docker server with web console and bulk deployment. Preview released Dec 23, still to be tested. Found via Self-Host Weekly (Dec 26).",
+    "url": "https://github.com/TraceApps/periscope",
+    "tags": [
+      "acces-distant",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 26 décembre 2026",
+      "label_en": "Self-Host Weekly — December 26, 2026",
+      "url": "https://selfh.st/weekly/2026-12-26/"
+    }
+  },
+  {
+    "date": "2026-12-28",
+    "name": "VaulTLS 1.5.0",
+    "name_en": "VaulTLS 1.5.0",
+    "summary": "Appli web auto-hébergée (GPL-3.0) pour gérer une PKI interne et des certificats mTLS. La 1.5.0 du 24 déc ajoute les CA intermédiaires, les successeurs de CA et les IP dans les certificats serveur, et corrige des failles. Trouvé via Self-Host Weekly du 26 déc.",
+    "summary_en": "Self-hosted web app (GPL-3.0) to run an internal PKI and mTLS certificates. 1.5.0 (Dec 24) adds intermediate CAs, CA successors and IP addresses in server certificates, and fixes security issues (back up before migrating). Found via Self-Host Weekly (Dec 26).",
+    "url": "https://github.com/7ritn/VaulTLS",
+    "tags": [
+      "securite",
+      "secrets",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 26 décembre 2026",
+      "label_en": "Self-Host Weekly — December 26, 2026",
+      "url": "https://selfh.st/weekly/2026-12-26/"
+    }
+  },
+  {
     "date": "2026-12-26",
     "name": "ServerBox 1.0.2209",
     "name_en": "ServerBox 1.0.2209",

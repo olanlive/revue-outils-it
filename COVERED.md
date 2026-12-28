@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-28 | homelab-diagram 0.7.0 | reseau, inventaire, self-hosting | https://github.com/Goblinmine/homelab-diagram | https://olanlive.github.io/revue-outils-it/#2026-12-28-homelab-diagram-0-7-0 |
+| 2026-12-28 | Periscope 1.0.0-preview.1 | acces-distant, self-hosting, emerging | https://github.com/TraceApps/periscope | https://olanlive.github.io/revue-outils-it/#2026-12-28-periscope-1-0-0-preview-1 |
+| 2026-12-28 | VaulTLS 1.5.0 | securite, secrets, self-hosting | https://github.com/7ritn/VaulTLS | https://olanlive.github.io/revue-outils-it/#2026-12-28-vaultls-1-5-0 |
 | 2026-12-26 | ServerBox 1.0.2209 | self-hosting, monitoring, virtualisation, acces-distant | https://github.com/lollipopkit/ServerBox | https://olanlive.github.io/revue-outils-it/#2026-12-26-serverbox-1-0-2209 |
 | 2026-12-26 | 1Panel 2.6.2 | self-hosting, deploiement, sauvegarde | https://github.com/1Panel-dev/1Panel | https://olanlive.github.io/revue-outils-it/#2026-12-26-1panel-2-6-2 |
 | 2026-12-26 | MeshCentral 1.3.3 | acces-distant, deploiement, securite, self-hosting | https://meshcentral.com/ | https://olanlive.github.io/revue-outils-it/#2026-12-26-meshcentral-1-3-3 |
