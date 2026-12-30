@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-30",
+    "name": "Pangolin 1.29",
+    "name_en": "Pangolin 1.29",
+    "summary": "Le tunnel inversé auto-hébergé qui remplace VPN et ports ouverts passe en 1.29 (28 déc, correctif 1.29.1 le 29) : routage DNS par nom, connexions juste-à-temps aux ressources privées, pages d'erreur et serveur MCP. Trouvé via la release GitHub fosrl/pangolin.",
+    "summary_en": "The self-hosted reverse tunnel that replaces VPNs and open ports reaches 1.29 (Dec 28, 1.29.1 fix on Dec 29): DNS match routing, just-in-time connections to private resources, error pages and an MCP server. Found via GitHub release fosrl/pangolin.",
+    "url": "https://pangolin.net/",
+    "tags": [
+      "acces-distant",
+      "reseau",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Release GitHub — fosrl/pangolin 1.29.0",
+      "label_en": "GitHub release — fosrl/pangolin 1.29.0",
+      "url": "https://github.com/fosrl/pangolin/releases/tag/1.29.0"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "dragoman 0.25.1",
+    "name_en": "dragoman 0.25.1",
+    "summary": "Projet non officiel (GPL-3.0, lancé le 21 déc) qui fait apparaître tes switches Cisco, MikroTik, OpenWrt ou EdgeSwitch dans le contrôleur UniFi : ports, trafic, clients et VLAN. La 0.25 du 29 déc ajoute Netgear, Zyxel et Cisco SG200. Trouvé via GitHub homelab.",
+    "summary_en": "Unofficial project (GPL-3.0, started Dec 21) that makes your Cisco, MikroTik, OpenWrt or EdgeSwitch switches show up in the UniFi controller: ports, traffic, clients and VLANs. 0.25 (Dec 29) adds Netgear, Zyxel and Cisco SG200. Found via GitHub topic homelab.",
+    "url": "https://github.com/wmcparla/dragoman",
+    "tags": [
+      "reseau",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub topic homelab",
+      "label_en": "GitHub topic homelab",
+      "url": "https://github.com/topics/homelab?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-30",
+    "name": "Scanopy 0.20.9",
+    "name_en": "Scanopy 0.20.9",
+    "summary": "Cartographie réseau auto-hébergée (AGPL-3.0, offres payantes) qui scanne tes sous-réseaux et met à jour schémas L2/L3 et inventaire. Installeur en une commande (0.20.6), failles corrigées en 0.20.7 ; la 0.20.9 du 27 déc répare l'install Windows. Trouvé via GitHub homelab.",
+    "summary_en": "Self-hosted network mapping (AGPL-3.0, paid plans) that scans your subnets and keeps L2/L3 diagrams and an inventory up to date. One-command installer since 0.20.6, security fixes in 0.20.7; 0.20.9 (Dec 27) fixes Windows installs. Found via GitHub topic homelab.",
+    "url": "https://github.com/scanopy/scanopy",
+    "tags": [
+      "freemium",
+      "reseau",
+      "inventaire",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "GitHub topic homelab",
+      "label_en": "GitHub topic homelab",
+      "url": "https://github.com/topics/homelab?o=desc&s=updated"
+    }
+  },
+  {
     "date": "2026-12-28",
     "name": "homelab-diagram 0.7.0",
     "name_en": "homelab-diagram 0.7.0",

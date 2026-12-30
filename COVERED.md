@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-12-30 | Pangolin 1.29 | acces-distant, reseau, self-hosting | https://pangolin.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-30-pangolin-1-29 |
+| 2026-12-30 | dragoman 0.25.1 | reseau, self-hosting, emerging | https://github.com/wmcparla/dragoman | https://olanlive.github.io/revue-outils-it/#2026-12-30-dragoman-0-25-1 |
+| 2026-12-30 | Scanopy 0.20.9 | freemium, reseau, inventaire, self-hosting | https://github.com/scanopy/scanopy | https://olanlive.github.io/revue-outils-it/#2026-12-30-scanopy-0-20-9 |
 | 2026-12-28 | homelab-diagram 0.7.0 | reseau, inventaire, self-hosting | https://github.com/Goblinmine/homelab-diagram | https://olanlive.github.io/revue-outils-it/#2026-12-28-homelab-diagram-0-7-0 |
 | 2026-12-28 | Periscope 1.0.0-preview.1 | acces-distant, self-hosting, emerging | https://github.com/TraceApps/periscope | https://olanlive.github.io/revue-outils-it/#2026-12-28-periscope-1-0-0-preview-1 |
 | 2026-12-28 | VaulTLS 1.5.0 | securite, secrets, self-hosting | https://github.com/7ritn/VaulTLS | https://olanlive.github.io/revue-outils-it/#2026-12-28-vaultls-1-5-0 |

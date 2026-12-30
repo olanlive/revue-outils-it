@@ -5,8 +5,39 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pangolin 1.29</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-30-pangolin-1-29</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-30-pangolin-1-29</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Le tunnel inversé auto-hébergé qui remplace VPN et ports ouverts passe en 1.29 (28 déc, correctif 1.29.1 le 29) : routage DNS par nom, connexions juste-à-temps aux ressources privées, pages d'erreur et serveur MCP. Trouvé via la release GitHub fosrl/pangolin.</description>
+      <category>acces-distant</category>
+      <category>reseau</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>dragoman 0.25.1</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-30-dragoman-0-25-1</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-30-dragoman-0-25-1</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Projet non officiel (GPL-3.0, lancé le 21 déc) qui fait apparaître tes switches Cisco, MikroTik, OpenWrt ou EdgeSwitch dans le contrôleur UniFi : ports, trafic, clients et VLAN. La 0.25 du 29 déc ajoute Netgear, Zyxel et Cisco SG200. Trouvé via GitHub homelab.</description>
+      <category>reseau</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Scanopy 0.20.9</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2026-12-30-scanopy-0-20-9</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-12-30-scanopy-0-20-9</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0100</pubDate>
+      <description>Cartographie réseau auto-hébergée (AGPL-3.0, offres payantes) qui scanne tes sous-réseaux et met à jour schémas L2/L3 et inventaire. Installeur en une commande (0.20.6), failles corrigées en 0.20.7 ; la 0.20.9 du 27 déc répare l'install Windows. Trouvé via GitHub homelab.</description>
+      <category>freemium</category>
+      <category>reseau</category>
+      <category>inventaire</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>homelab-diagram 0.7.0</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-28-homelab-diagram-0-7-0</link>
@@ -987,37 +1018,6 @@
       <category>deploiement</category>
       <category>securite</category>
       <category>self-hosting</category>
-    </item>
-    <item>
-      <title>ntfy 2.37.2</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-07-ntfy-2-37-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-07-ntfy-2-37-2</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Notifications push self-host (déjà vue en 2.31.1) : la 2.37.0 du 2 nov partage l’abonné UnifiedPush entre serveurs et ajoute Retry-After / RateLimit ; 2.37.2 le 4 nov. Trouvé via la release GitHub.</description>
-      <category>monitoring</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>ownCloud Infinite Scale 8.2.3</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-07-owncloud-infinite-scale-8-2-3</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-07-owncloud-infinite-scale-8-2-3</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Stockage fichiers self-host : la 8.2.3 du 6 nov corrige des dépendances vulnérables (golang.org/x/net…) et un data race sur le thème Web. Trouvé via la release GitHub.</description>
-      <category>stockage</category>
-      <category>securite</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>s3-orchestrator</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-06-s3-orchestrator</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-06-s3-orchestrator</guid>
-      <pubDate>Fri, 06 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Couche S3 open source (MIT) : un endpoint unique devant plusieurs backends (B2, R2, MinIO, Wasabi…), copies N, quotas, zstd et chiffrement enveloppe. Ajouté à awesome-selfhosted le 2 nov. Trouvé via awesome-selfhosted-data.</description>
-      <category>stockage</category>
-      <category>s3</category>
-      <category>sauvegarde</category>
-      <category>self-hosting</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>
