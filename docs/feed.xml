@@ -5,8 +5,40 @@
     <link>https://olanlive.github.io/revue-outils-it/</link>
     <description>Veille outils IT pour studio 3D — render farm, stockage, sauvegarde, déploiement, réseau, sécurité — open source d’abord.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-outils-it/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PowerAcorn 0.1.0-preview.46</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2027-01-02-poweracorn-0-1-0-preview-46</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2027-01-02-poweracorn-0-1-0-preview-46</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Tableau de bord web pour NUT : il configure ton onduleur USB pas à pas, envoie des alertes mail et éteint d'autres machines en SSH pendant une coupure. Bêta sortie le 29 déc, licence maison gratuite. Trouvé via Self-Host Weekly du 1er janv.</description>
+      <category>gratuit</category>
+      <category>monitoring</category>
+      <category>self-hosting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Beszel 0.22.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2027-01-02-beszel-0-22-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2027-01-02-beszel-0-22-0</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Le monitoring léger de serveurs passe en 0.22.0 (29 déc) : suivi des VM et conteneurs LXC Proxmox, timers systemd, alertes inodes, redémarrages et mises à jour en attente, serveur MCP optionnel. Trouvé via Self-Host Weekly du 1er janv.</description>
+      <category>monitoring</category>
+      <category>virtualisation</category>
+      <category>self-hosting</category>
+    </item>
+    <item>
+      <title>Maltrail 4.0</title>
+      <link>https://olanlive.github.io/revue-outils-it/#2027-01-02-maltrail-4-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2027-01-02-maltrail-4-0</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0100</pubDate>
+      <description>Le détecteur de trafic malveillant sur ton réseau passe en 4.0 (1er janv) : tout se règle dans le dashboard, courte liste de menaces, détection rétroactive des postes déjà en contact, alertes mail, Slack ou Teams. Trouvé via KitPloit.</description>
+      <category>securite</category>
+      <category>reseau</category>
+      <category>monitoring</category>
+      <category>self-hosting</category>
+    </item>
     <item>
       <title>Pangolin 1.29</title>
       <link>https://olanlive.github.io/revue-outils-it/#2026-12-30-pangolin-1-29</link>
@@ -988,36 +1020,6 @@
       <category>self-hosting</category>
       <category>pipeline</category>
       <category>securite</category>
-    </item>
-    <item>
-      <title>wolf 2026.11</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-07-wolf-2026-11</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-07-wolf-2026-11</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Hôte Moonlight/Sunshine pour diffuser des bureaux et GPU via Docker : première release mensuelle (2026.11) après 2 ans, image Fedora + drivers Mesa à jour. Idéal pour postes 3D distants. Trouvé via la release GitHub.</description>
-      <category>acces-distant</category>
-      <category>virtualisation</category>
-      <category>render-farm</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Zabbix 8.0.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-07-zabbix-8-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-07-zabbix-8-0-0</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Supervision open source entreprise : la 8.0.0 du 5 nov ajoute OpenTelemetry (traces, collector proxy), backend ClickHouse, UI modernisée et templates Proxmox/GLPI. Trouvé via les notes officielles Zabbix.</description>
-      <category>monitoring</category>
-      <category>self-hosting</category>
-    </item>
-    <item>
-      <title>Coolify 4.6.0</title>
-      <link>https://olanlive.github.io/revue-outils-it/#2026-11-07-coolify-4-6-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-outils-it/#2026-11-07-coolify-4-6-0</guid>
-      <pubDate>Sat, 07 Nov 2026 09:00:00 +0100</pubDate>
-      <description>Plateforme de déploiement self-host (déjà vue en 4.5.0) : la 4.6.0 du 2 nov exige l’ability « delete » (ou root) pour toute suppression API/MCP et durcit la CI GitHub. Trouvé via la release GitHub.</description>
-      <category>deploiement</category>
-      <category>securite</category>
-      <category>self-hosting</category>
     </item>
   </channel>
 </rss>

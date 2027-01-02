@@ -1,5 +1,61 @@
 [
   {
+    "date": "2027-01-02",
+    "name": "PowerAcorn 0.1.0-preview.46",
+    "name_en": "PowerAcorn 0.1.0-preview.46",
+    "summary": "Tableau de bord web pour NUT : il configure ton onduleur USB pas à pas, envoie des alertes mail et éteint d'autres machines en SSH pendant une coupure. Bêta sortie le 29 déc, licence maison gratuite. Trouvé via Self-Host Weekly du 1er janv.",
+    "summary_en": "A web dashboard for NUT: it sets up your USB UPS step by step, sends email alerts and shuts down other machines over SSH during an outage. Beta released Dec 29, free-to-use custom license. Found via Self-Host Weekly of Jan 1.",
+    "url": "https://github.com/JustASquirrelinAround/PowerAcorn",
+    "tags": [
+      "gratuit",
+      "monitoring",
+      "self-hosting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 1er janvier 2027",
+      "label_en": "Self-Host Weekly — January 1, 2027",
+      "url": "https://selfh.st/weekly/2027-01-01/"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Beszel 0.22.0",
+    "name_en": "Beszel 0.22.0",
+    "summary": "Le monitoring léger de serveurs passe en 0.22.0 (29 déc) : suivi des VM et conteneurs LXC Proxmox, timers systemd, alertes inodes, redémarrages et mises à jour en attente, serveur MCP optionnel. Trouvé via Self-Host Weekly du 1er janv.",
+    "summary_en": "The lightweight server monitor reaches 0.22.0 (Dec 29): Proxmox VM and LXC guest monitoring, systemd timers, alerts for inodes, reboots and pending updates, optional MCP server. Found via Self-Host Weekly of Jan 1.",
+    "url": "https://beszel.dev/",
+    "tags": [
+      "monitoring",
+      "virtualisation",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "Self-Host Weekly — 1er janvier 2027",
+      "label_en": "Self-Host Weekly — January 1, 2027",
+      "url": "https://selfh.st/weekly/2027-01-01/"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "name": "Maltrail 4.0",
+    "name_en": "Maltrail 4.0",
+    "summary": "Le détecteur de trafic malveillant sur ton réseau passe en 4.0 (1er janv) : tout se règle dans le dashboard, courte liste de menaces, détection rétroactive des postes déjà en contact, alertes mail, Slack ou Teams. Trouvé via KitPloit.",
+    "summary_en": "The malicious-traffic detector for your network reaches 4.0 (Jan 1): everything is set in the dashboard, a short list of threats, retro-detection of devices that already made contact, alerts by email, Slack or Teams. Found via KitPloit.",
+    "url": "https://github.com/stamparm/maltrail",
+    "tags": [
+      "securite",
+      "reseau",
+      "monitoring",
+      "self-hosting"
+    ],
+    "source": {
+      "label": "KitPloit — maltrail v4.0",
+      "label_en": "KitPloit — maltrail v4.0",
+      "url": "https://kitploit.com/en/posts/maltrail-3ba1bd71d9a43791"
+    }
+  },
+  {
     "date": "2026-12-30",
     "name": "Pangolin 1.29",
     "name_en": "Pangolin 1.29",

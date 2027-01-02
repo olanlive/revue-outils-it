@@ -7,6 +7,9 @@ Hors périmètre : 3D/VFX créatifs (voir `olanlive/revue-oss-3d`) et audio/vid�
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2027-01-02 | PowerAcorn 0.1.0-preview.46 | gratuit, monitoring, self-hosting, emerging | https://github.com/JustASquirrelinAround/PowerAcorn | https://olanlive.github.io/revue-outils-it/#2027-01-02-poweracorn-0-1-0-preview-46 |
+| 2027-01-02 | Beszel 0.22.0 | monitoring, virtualisation, self-hosting | https://beszel.dev/ | https://olanlive.github.io/revue-outils-it/#2027-01-02-beszel-0-22-0 |
+| 2027-01-02 | Maltrail 4.0 | securite, reseau, monitoring, self-hosting | https://github.com/stamparm/maltrail | https://olanlive.github.io/revue-outils-it/#2027-01-02-maltrail-4-0 |
 | 2026-12-30 | Pangolin 1.29 | acces-distant, reseau, self-hosting | https://pangolin.net/ | https://olanlive.github.io/revue-outils-it/#2026-12-30-pangolin-1-29 |
 | 2026-12-30 | dragoman 0.25.1 | reseau, self-hosting, emerging | https://github.com/wmcparla/dragoman | https://olanlive.github.io/revue-outils-it/#2026-12-30-dragoman-0-25-1 |
 | 2026-12-30 | Scanopy 0.20.9 | freemium, reseau, inventaire, self-hosting | https://github.com/scanopy/scanopy | https://olanlive.github.io/revue-outils-it/#2026-12-30-scanopy-0-20-9 |
